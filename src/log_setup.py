@@ -3,7 +3,7 @@ import sys
 
 from src.config import LOG_FILE
 
-LOGGER_NAME = "w4"
+LOGGER_NAME = "w5"
 LOG_FORMAT = "%(asctime)s %(levelname)s %(name)s %(message)s"
 
 
