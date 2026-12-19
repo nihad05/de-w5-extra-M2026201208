@@ -1,0 +1,25 @@
+collecting ... collected 21 items
+
+tests/test_incremental.py::test_first_run_starts_from_initial_date PASSED [  4%]
+tests/test_incremental.py::test_next_day_reloads_lookback_plus_new_day PASSED [  9%]
+tests/test_incremental.py::test_same_day_rerun_only_reloads_lookback PASSED [ 14%]
+tests/test_incremental.py::test_rerun_of_older_day_does_not_reload_future PASSED [ 19%]
+tests/test_incremental.py::test_window_never_starts_before_initial_date PASSED [ 23%]
+tests/test_incremental.py::test_until_before_initial_date_is_rejected PASSED [ 28%]
+tests/test_incremental.py::test_split_by_day_groups_hours PASSED         [ 33%]
+tests/test_incremental.py::test_retry_after_in_seconds PASSED            [ 38%]
+tests/test_incremental.py::test_retry_after_as_http_date PASSED          [ 42%]
+tests/test_incremental.py::test_missing_or_garbage_retry_after PASSED    [ 47%]
+tests/test_quality.py::test_clean_day_passes_every_check PASSED          [ 52%]
+tests/test_quality.py::test_missing_column_fails_schema_and_stops PASSED [ 57%]
+tests/test_quality.py::test_duplicate_hour_fails_unique_check PASSED     [ 61%]
+tests/test_quality.py::test_missing_hours_fail_completeness PASSED       [ 66%]
+tests/test_quality.py::test_null_measurement_goes_to_quarantine PASSED   [ 71%]
+tests/test_quality.py::test_physically_impossible_values_go_to_quarantine[temperature_2m-75.0] PASSED [ 76%]
+tests/test_quality.py::test_physically_impossible_values_go_to_quarantine[relative_humidity_2m-130.0] PASSED [ 80%]
+tests/test_quality.py::test_physically_impossible_values_go_to_quarantine[pm2_5--1.0] PASSED [ 85%]
+tests/test_quality.py::test_physically_impossible_values_go_to_quarantine[precipitation--0.5] PASSED [ 90%]
+tests/test_quality.py::test_pm25_above_pm10_is_inconsistent PASSED       [ 95%]
+tests/test_quality.py::test_row_with_several_problems_lists_every_reason PASSED [100%]
+
+============================== 21 passed in 0.45s ==============================

@@ -1,0 +1,33 @@
+$ whoami
+nihad
+$ date
+Sat Dec 19 23:31:29 +04 2026
+Tələbə ID: M2026201208   şəhərlər: Mingəçevir, Naxçıvan, Lənkəran
+
+Başlanğıc vəziyyət:
+  COUNT(*) silver_hourly=1008 gold_city_daily=42 quarantine=0
+  watermark: lankaran=2026-11-14, mingachevir=2026-11-14, nakhchivan=2026-11-14
+
+=== python -m src.pipeline --until 2026-11-14 ===
+PLAN city=mingachevir watermark=2026-11-14 until=2026-11-14 lookback_days=2 window=2026-11-13..2026-11-14 days=2
+PLAN city=nakhchivan watermark=2026-11-14 until=2026-11-14 lookback_days=2 window=2026-11-13..2026-11-14 days=2
+PLAN city=lankaran watermark=2026-11-14 until=2026-11-14 lookback_days=2 window=2026-11-13..2026-11-14 days=2
+LOAD_DONE until=2026-11-14 silver_count 1008->1008 gold_count 42->42 quarantine_count 0->0
+  COUNT(*) silver_hourly=1008 gold_city_daily=42 quarantine=0
+  watermark: lankaran=2026-11-14, mingachevir=2026-11-14, nakhchivan=2026-11-14
+
+=== python -m src.pipeline --until 2026-11-14 ===
+PLAN city=mingachevir watermark=2026-11-14 until=2026-11-14 lookback_days=2 window=2026-11-13..2026-11-14 days=2
+PLAN city=nakhchivan watermark=2026-11-14 until=2026-11-14 lookback_days=2 window=2026-11-13..2026-11-14 days=2
+PLAN city=lankaran watermark=2026-11-14 until=2026-11-14 lookback_days=2 window=2026-11-13..2026-11-14 days=2
+LOAD_DONE until=2026-11-14 silver_count 1008->1008 gold_count 42->42 quarantine_count 0->0
+  COUNT(*) silver_hourly=1008 gold_city_daily=42 quarantine=0
+  watermark: lankaran=2026-11-14, mingachevir=2026-11-14, nakhchivan=2026-11-14
+
+=== python -m src.pipeline --until 2026-11-15 ===
+PLAN city=mingachevir watermark=2026-11-14 until=2026-11-15 lookback_days=2 window=2026-11-13..2026-11-15 days=3
+PLAN city=nakhchivan watermark=2026-11-14 until=2026-11-15 lookback_days=2 window=2026-11-13..2026-11-15 days=3
+PLAN city=lankaran watermark=2026-11-14 until=2026-11-15 lookback_days=2 window=2026-11-13..2026-11-15 days=3
+LOAD_DONE until=2026-11-15 silver_count 1008->1080 gold_count 42->45 quarantine_count 0->0
+  COUNT(*) silver_hourly=1080 gold_city_daily=45 quarantine=0
+  watermark: lankaran=2026-11-15, mingachevir=2026-11-15, nakhchivan=2026-11-15

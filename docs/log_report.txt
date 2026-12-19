@@ -1,0 +1,49 @@
+log file            : /Users/nihad/Downloads/de-w5-M2026201208/logs/pipeline.log
+pipeline runs       : 17
+total requests      : 102  {'200': 102}
+latency ms          : median=188 max=1346
+total retries       : 0  {}
+gave up             : 0
+longest wait        : 0.000s  
+city-days fetched   : 138 incremental vs 444 full reload (69% less)
+validated rows      : clean=3312 quarantined=0
+dq checks (check, status) -> count:
+  completeness_24h       PASS  51
+  keys_not_null          PASS  51
+  measurement_not_null   PASS  51
+  pm25_le_pm10           PASS  51
+  schema                 PASS  51
+  unique_city_ts         PASS  51
+  valid_range            PASS  51
+
+WHO PM2.5 24h həddini aşan günlər (şəhər üzrə):
+       city  exceeded_days  days  worst_daily_avg_pm25
+   lankaran              3    15                 23.39
+mingachevir              1    15                 19.53
+ nakhchivan              0    15                 11.45
+
+Ən çirkli gün (orta PM2.5):
+    city        day  avg_pm25  max_pm25
+lankaran 2026-11-03     23.39      31.4
+
+Ən isti gün (maks. temperatur):
+       city        day  max_temp_c  avg_temp_c
+mingachevir 2026-11-15        22.2       17.08
+
+Ən soyuq gün (min. temperatur):
+      city        day  min_temp_c  avg_temp_c
+nakhchivan 2026-11-12        -1.3         4.2
+
+Ən yağışlı gün:
+      city        day  total_precip_mm
+nakhchivan 2026-11-08             20.2
+
+Cədvəl sayları:
+ silver_hourly  gold_city_daily  quarantine  dq_results
+          1080               45           0         357
+
+Watermark:
+       city   last_day                       updated_at
+   lankaran 2026-11-15 2026-12-19 23:31:35.640023+04:00
+mingachevir 2026-11-15 2026-12-19 23:31:35.640023+04:00
+ nakhchivan 2026-11-15 2026-12-19 23:31:35.640023+04:00

@@ -1,0 +1,29 @@
+[2026-12-19T23:30:47.801+0400] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-19T23:30:47.805+0400] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: week5_M2026201208.extract backfill__2026-11-14T00:00:00+00:00 [queued]>
+[2026-12-19T23:30:47.807+0400] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: week5_M2026201208.extract backfill__2026-11-14T00:00:00+00:00 [queued]>
+[2026-12-19T23:30:47.807+0400] {taskinstance.py:2867} INFO - Starting attempt 1 of 3
+[2026-12-19T23:30:47.813+0400] {taskinstance.py:2890} INFO - Executing <Task(_PythonDecoratedOperator): extract> on 2026-11-14 00:00:00+00:00
+[2026-12-19T23:30:47.821+0400] {standard_task_runner.py:72} INFO - Started process 47894 to run task
+[2026-12-19T23:30:47.827+0400] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'week5_M2026201208', 'extract', 'backfill__2026-11-14T00:00:00+00:00', '--job-id', '54', '--pool', 'default_pool', '--raw', '--subdir', 'DAGS_FOLDER/week5_M2026201208.py', '--cfg-path', '/var/folders/xk/rsf5jwy14w3fbvdcq8j08wwh0000gn/T/tmp5ry45ycx']
+[2026-12-19T23:30:47.831+0400] {standard_task_runner.py:105} INFO - Job 54: Subtask extract
+[2026-12-19T23:30:47.844+0400] {task_command.py:467} INFO - Running <TaskInstance: week5_M2026201208.extract backfill__2026-11-14T00:00:00+00:00 [running]> on host Nihads-MacBook-Air.local
+[2026-12-19T23:30:47.869+0400] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='M2026201208' AIRFLOW_CTX_DAG_ID='week5_M2026201208' AIRFLOW_CTX_TASK_ID='extract' AIRFLOW_CTX_EXECUTION_DATE='2026-11-14T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='backfill__2026-11-14T00:00:00+00:00'
+[2026-12-19T23:30:47.869+0400] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-19T23:30:47.909+0400] {extract.py:113} INFO - PLAN city=mingachevir watermark=2026-11-13 until=2026-11-14 lookback_days=2 window=2026-11-12..2026-11-14 days=3
+[2026-12-19T23:30:48.406+0400] {http_client.py:55} INFO - REQUEST source=weather city=mingachevir start=2026-11-12 end=2026-11-14 attempt=1 status=200 ms=494
+[2026-12-19T23:30:48.768+0400] {http_client.py:55} INFO - REQUEST source=air city=mingachevir start=2026-11-12 end=2026-11-14 attempt=1 status=200 ms=356
+[2026-12-19T23:30:48.773+0400] {extract.py:119} INFO - EXTRACT_DONE city=mingachevir start=2026-11-12 end=2026-11-14 days=3 weather_rows=72 air_rows=72
+[2026-12-19T23:30:48.774+0400] {extract.py:113} INFO - PLAN city=nakhchivan watermark=2026-11-13 until=2026-11-14 lookback_days=2 window=2026-11-12..2026-11-14 days=3
+[2026-12-19T23:30:49.083+0400] {http_client.py:55} INFO - REQUEST source=weather city=nakhchivan start=2026-11-12 end=2026-11-14 attempt=1 status=200 ms=307
+[2026-12-19T23:30:49.175+0400] {http_client.py:55} INFO - REQUEST source=air city=nakhchivan start=2026-11-12 end=2026-11-14 attempt=1 status=200 ms=85
+[2026-12-19T23:30:49.182+0400] {extract.py:119} INFO - EXTRACT_DONE city=nakhchivan start=2026-11-12 end=2026-11-14 days=3 weather_rows=72 air_rows=72
+[2026-12-19T23:30:49.183+0400] {extract.py:113} INFO - PLAN city=lankaran watermark=2026-11-13 until=2026-11-14 lookback_days=2 window=2026-11-12..2026-11-14 days=3
+[2026-12-19T23:30:49.569+0400] {http_client.py:55} INFO - REQUEST source=weather city=lankaran start=2026-11-12 end=2026-11-14 attempt=1 status=200 ms=384
+[2026-12-19T23:30:49.981+0400] {http_client.py:55} INFO - REQUEST source=air city=lankaran start=2026-11-12 end=2026-11-14 attempt=1 status=200 ms=408
+[2026-12-19T23:30:49.988+0400] {extract.py:119} INFO - EXTRACT_DONE city=lankaran start=2026-11-12 end=2026-11-14 days=3 weather_rows=72 air_rows=72
+[2026-12-19T23:30:49.989+0400] {python.py:240} INFO - Done. Returned value was: {'until': '2026-11-14', 'windows': {'mingachevir': {'start': '2026-11-12', 'end': '2026-11-14'}, 'nakhchivan': {'start': '2026-11-12', 'end': '2026-11-14'}, 'lankaran': {'start': '2026-11-12', 'end': '2026-11-14'}}}
+[2026-12-19T23:30:50.023+0400] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-19T23:30:50.025+0400] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=week5_M2026201208, task_id=extract, run_id=backfill__2026-11-14T00:00:00+00:00, execution_date=20261114T000000, start_date=20261219T193047, end_date=20261219T193050
+[2026-12-19T23:30:50.080+0400] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-19T23:30:50.103+0400] {taskinstance.py:3901} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-19T23:30:50.104+0400] {local_task_job_runner.py:245} INFO - ::endgroup::

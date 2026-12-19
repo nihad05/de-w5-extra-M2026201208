@@ -1,0 +1,737 @@
+2026-12-19 23:23:49,703 INFO w5 PLAN city=mingachevir watermark=None until=2026-11-01 lookback_days=2 window=2026-11-01..2026-11-01 days=1
+2026-12-19 23:23:50,075 INFO w5 REQUEST source=weather city=mingachevir start=2026-11-01 end=2026-11-01 attempt=1 status=200 ms=372
+2026-12-19 23:23:50,406 INFO w5 REQUEST source=air city=mingachevir start=2026-11-01 end=2026-11-01 attempt=1 status=200 ms=325
+2026-12-19 23:23:50,416 INFO w5 EXTRACT_DONE city=mingachevir start=2026-11-01 end=2026-11-01 days=1 weather_rows=24 air_rows=24
+2026-12-19 23:23:50,421 INFO w5 PLAN city=nakhchivan watermark=None until=2026-11-01 lookback_days=2 window=2026-11-01..2026-11-01 days=1
+2026-12-19 23:23:50,589 INFO w5 REQUEST source=weather city=nakhchivan start=2026-11-01 end=2026-11-01 attempt=1 status=200 ms=167
+2026-12-19 23:23:50,672 INFO w5 REQUEST source=air city=nakhchivan start=2026-11-01 end=2026-11-01 attempt=1 status=200 ms=80
+2026-12-19 23:23:50,675 INFO w5 EXTRACT_DONE city=nakhchivan start=2026-11-01 end=2026-11-01 days=1 weather_rows=24 air_rows=24
+2026-12-19 23:23:50,677 INFO w5 PLAN city=lankaran watermark=None until=2026-11-01 lookback_days=2 window=2026-11-01..2026-11-01 days=1
+2026-12-19 23:23:50,861 INFO w5 REQUEST source=weather city=lankaran start=2026-11-01 end=2026-11-01 attempt=1 status=200 ms=183
+2026-12-19 23:23:50,951 INFO w5 REQUEST source=air city=lankaran start=2026-11-01 end=2026-11-01 attempt=1 status=200 ms=84
+2026-12-19 23:23:50,952 INFO w5 EXTRACT_DONE city=lankaran start=2026-11-01 end=2026-11-01 days=1 weather_rows=24 air_rows=24
+2026-12-19 23:23:58,381 INFO w5 DQ run_id=2026-11-01__20261219T192358 city=mingachevir check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:23:58,381 INFO w5 DQ run_id=2026-11-01__20261219T192358 city=mingachevir check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:23:58,382 INFO w5 DQ run_id=2026-11-01__20261219T192358 city=mingachevir check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:23:58,382 INFO w5 DQ run_id=2026-11-01__20261219T192358 city=mingachevir check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:23:58,382 INFO w5 DQ run_id=2026-11-01__20261219T192358 city=mingachevir check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:23:58,383 INFO w5 DQ run_id=2026-11-01__20261219T192358 city=mingachevir check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:23:58,383 INFO w5 DQ run_id=2026-11-01__20261219T192358 city=mingachevir check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:23:58,468 INFO w5 VALIDATE_DONE city=mingachevir window=2026-11-01..2026-11-01 clean_rows=24 quarantined_rows=0
+2026-12-19 23:23:58,478 INFO w5 DQ run_id=2026-11-01__20261219T192358 city=nakhchivan check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:23:58,478 INFO w5 DQ run_id=2026-11-01__20261219T192358 city=nakhchivan check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:23:58,479 INFO w5 DQ run_id=2026-11-01__20261219T192358 city=nakhchivan check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:23:58,479 INFO w5 DQ run_id=2026-11-01__20261219T192358 city=nakhchivan check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:23:58,479 INFO w5 DQ run_id=2026-11-01__20261219T192358 city=nakhchivan check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:23:58,479 INFO w5 DQ run_id=2026-11-01__20261219T192358 city=nakhchivan check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:23:58,479 INFO w5 DQ run_id=2026-11-01__20261219T192358 city=nakhchivan check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:23:58,481 INFO w5 VALIDATE_DONE city=nakhchivan window=2026-11-01..2026-11-01 clean_rows=24 quarantined_rows=0
+2026-12-19 23:23:58,489 INFO w5 DQ run_id=2026-11-01__20261219T192358 city=lankaran check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:23:58,490 INFO w5 DQ run_id=2026-11-01__20261219T192358 city=lankaran check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:23:58,490 INFO w5 DQ run_id=2026-11-01__20261219T192358 city=lankaran check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:23:58,490 INFO w5 DQ run_id=2026-11-01__20261219T192358 city=lankaran check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:23:58,490 INFO w5 DQ run_id=2026-11-01__20261219T192358 city=lankaran check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:23:58,491 INFO w5 DQ run_id=2026-11-01__20261219T192358 city=lankaran check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:23:58,491 INFO w5 DQ run_id=2026-11-01__20261219T192358 city=lankaran check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:23:58,492 INFO w5 VALIDATE_DONE city=lankaran window=2026-11-01..2026-11-01 clean_rows=24 quarantined_rows=0
+2026-12-19 23:24:05,823 INFO w5 TRANSFORM_DONE city=mingachevir window=2026-11-01..2026-11-01 silver_rows=24 gold_rows=1 who_exceeded_days=0
+2026-12-19 23:24:05,828 INFO w5 TRANSFORM_DONE city=nakhchivan window=2026-11-01..2026-11-01 silver_rows=24 gold_rows=1 who_exceeded_days=0
+2026-12-19 23:24:05,832 INFO w5 TRANSFORM_DONE city=lankaran window=2026-11-01..2026-11-01 silver_rows=24 gold_rows=1 who_exceeded_days=0
+2026-12-19 23:24:13,252 INFO w5 LOAD_CITY city=mingachevir silver_rows=24 gold_rows=1 quarantine_rows=0 watermark=2026-11-01
+2026-12-19 23:24:13,252 INFO w5 LOAD_CITY city=nakhchivan silver_rows=24 gold_rows=1 quarantine_rows=0 watermark=2026-11-01
+2026-12-19 23:24:13,252 INFO w5 LOAD_CITY city=lankaran silver_rows=24 gold_rows=1 quarantine_rows=0 watermark=2026-11-01
+2026-12-19 23:24:13,253 INFO w5 LOAD_DONE until=2026-11-01 silver_count 0->72 gold_count 0->3 quarantine_count 0->0
+2026-12-19 23:24:21,285 INFO w5 PLAN city=mingachevir watermark=2026-11-01 until=2026-11-02 lookback_days=2 window=2026-11-01..2026-11-02 days=2
+2026-12-19 23:24:21,617 INFO w5 REQUEST source=weather city=mingachevir start=2026-11-01 end=2026-11-02 attempt=1 status=200 ms=331
+2026-12-19 23:24:21,965 INFO w5 REQUEST source=air city=mingachevir start=2026-11-01 end=2026-11-02 attempt=1 status=200 ms=340
+2026-12-19 23:24:21,969 INFO w5 EXTRACT_DONE city=mingachevir start=2026-11-01 end=2026-11-02 days=2 weather_rows=48 air_rows=48
+2026-12-19 23:24:21,969 INFO w5 PLAN city=nakhchivan watermark=2026-11-01 until=2026-11-02 lookback_days=2 window=2026-11-01..2026-11-02 days=2
+2026-12-19 23:24:22,116 INFO w5 REQUEST source=weather city=nakhchivan start=2026-11-01 end=2026-11-02 attempt=1 status=200 ms=146
+2026-12-19 23:24:22,211 INFO w5 REQUEST source=air city=nakhchivan start=2026-11-01 end=2026-11-02 attempt=1 status=200 ms=90
+2026-12-19 23:24:22,217 INFO w5 EXTRACT_DONE city=nakhchivan start=2026-11-01 end=2026-11-02 days=2 weather_rows=48 air_rows=48
+2026-12-19 23:24:22,217 INFO w5 PLAN city=lankaran watermark=2026-11-01 until=2026-11-02 lookback_days=2 window=2026-11-01..2026-11-02 days=2
+2026-12-19 23:24:22,414 INFO w5 REQUEST source=weather city=lankaran start=2026-11-01 end=2026-11-02 attempt=1 status=200 ms=195
+2026-12-19 23:24:22,518 INFO w5 REQUEST source=air city=lankaran start=2026-11-01 end=2026-11-02 attempt=1 status=200 ms=99
+2026-12-19 23:24:22,523 INFO w5 EXTRACT_DONE city=lankaran start=2026-11-01 end=2026-11-02 days=2 weather_rows=48 air_rows=48
+2026-12-19 23:24:29,874 INFO w5 DQ run_id=2026-11-02__20261219T192429 city=mingachevir check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:24:29,874 INFO w5 DQ run_id=2026-11-02__20261219T192429 city=mingachevir check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:24:29,874 INFO w5 DQ run_id=2026-11-02__20261219T192429 city=mingachevir check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:24:29,875 INFO w5 DQ run_id=2026-11-02__20261219T192429 city=mingachevir check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:24:29,875 INFO w5 DQ run_id=2026-11-02__20261219T192429 city=mingachevir check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:24:29,875 INFO w5 DQ run_id=2026-11-02__20261219T192429 city=mingachevir check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:24:29,876 INFO w5 DQ run_id=2026-11-02__20261219T192429 city=mingachevir check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:24:29,953 INFO w5 VALIDATE_DONE city=mingachevir window=2026-11-01..2026-11-02 clean_rows=48 quarantined_rows=0
+2026-12-19 23:24:29,964 INFO w5 DQ run_id=2026-11-02__20261219T192429 city=nakhchivan check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:24:29,964 INFO w5 DQ run_id=2026-11-02__20261219T192429 city=nakhchivan check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:24:29,965 INFO w5 DQ run_id=2026-11-02__20261219T192429 city=nakhchivan check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:24:29,965 INFO w5 DQ run_id=2026-11-02__20261219T192429 city=nakhchivan check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:24:29,965 INFO w5 DQ run_id=2026-11-02__20261219T192429 city=nakhchivan check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:24:29,965 INFO w5 DQ run_id=2026-11-02__20261219T192429 city=nakhchivan check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:24:29,966 INFO w5 DQ run_id=2026-11-02__20261219T192429 city=nakhchivan check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:24:29,968 INFO w5 VALIDATE_DONE city=nakhchivan window=2026-11-01..2026-11-02 clean_rows=48 quarantined_rows=0
+2026-12-19 23:24:29,978 INFO w5 DQ run_id=2026-11-02__20261219T192429 city=lankaran check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:24:29,979 INFO w5 DQ run_id=2026-11-02__20261219T192429 city=lankaran check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:24:29,979 INFO w5 DQ run_id=2026-11-02__20261219T192429 city=lankaran check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:24:29,979 INFO w5 DQ run_id=2026-11-02__20261219T192429 city=lankaran check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:24:29,980 INFO w5 DQ run_id=2026-11-02__20261219T192429 city=lankaran check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:24:29,980 INFO w5 DQ run_id=2026-11-02__20261219T192429 city=lankaran check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:24:29,980 INFO w5 DQ run_id=2026-11-02__20261219T192429 city=lankaran check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:24:29,983 INFO w5 VALIDATE_DONE city=lankaran window=2026-11-01..2026-11-02 clean_rows=48 quarantined_rows=0
+2026-12-19 23:24:37,320 INFO w5 TRANSFORM_DONE city=mingachevir window=2026-11-01..2026-11-02 silver_rows=48 gold_rows=2 who_exceeded_days=0
+2026-12-19 23:24:37,325 INFO w5 TRANSFORM_DONE city=nakhchivan window=2026-11-01..2026-11-02 silver_rows=48 gold_rows=2 who_exceeded_days=0
+2026-12-19 23:24:37,330 INFO w5 TRANSFORM_DONE city=lankaran window=2026-11-01..2026-11-02 silver_rows=48 gold_rows=2 who_exceeded_days=1
+2026-12-19 23:24:44,608 INFO w5 LOAD_CITY city=mingachevir silver_rows=48 gold_rows=2 quarantine_rows=0 watermark=2026-11-02
+2026-12-19 23:24:44,608 INFO w5 LOAD_CITY city=nakhchivan silver_rows=48 gold_rows=2 quarantine_rows=0 watermark=2026-11-02
+2026-12-19 23:24:44,608 INFO w5 LOAD_CITY city=lankaran silver_rows=48 gold_rows=2 quarantine_rows=0 watermark=2026-11-02
+2026-12-19 23:24:44,609 INFO w5 LOAD_DONE until=2026-11-02 silver_count 72->144 gold_count 3->6 quarantine_count 0->0
+2026-12-19 23:24:52,568 INFO w5 PLAN city=mingachevir watermark=2026-11-02 until=2026-11-03 lookback_days=2 window=2026-11-01..2026-11-03 days=3
+2026-12-19 23:24:52,889 INFO w5 REQUEST source=weather city=mingachevir start=2026-11-01 end=2026-11-03 attempt=1 status=200 ms=320
+2026-12-19 23:24:53,240 INFO w5 REQUEST source=air city=mingachevir start=2026-11-01 end=2026-11-03 attempt=1 status=200 ms=345
+2026-12-19 23:24:53,247 INFO w5 EXTRACT_DONE city=mingachevir start=2026-11-01 end=2026-11-03 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:24:53,248 INFO w5 PLAN city=nakhchivan watermark=2026-11-02 until=2026-11-03 lookback_days=2 window=2026-11-01..2026-11-03 days=3
+2026-12-19 23:24:53,421 INFO w5 REQUEST source=weather city=nakhchivan start=2026-11-01 end=2026-11-03 attempt=1 status=200 ms=171
+2026-12-19 23:24:53,518 INFO w5 REQUEST source=air city=nakhchivan start=2026-11-01 end=2026-11-03 attempt=1 status=200 ms=88
+2026-12-19 23:24:53,522 INFO w5 EXTRACT_DONE city=nakhchivan start=2026-11-01 end=2026-11-03 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:24:53,522 INFO w5 PLAN city=lankaran watermark=2026-11-02 until=2026-11-03 lookback_days=2 window=2026-11-01..2026-11-03 days=3
+2026-12-19 23:24:53,704 INFO w5 REQUEST source=weather city=lankaran start=2026-11-01 end=2026-11-03 attempt=1 status=200 ms=181
+2026-12-19 23:24:53,796 INFO w5 REQUEST source=air city=lankaran start=2026-11-01 end=2026-11-03 attempt=1 status=200 ms=86
+2026-12-19 23:24:53,803 INFO w5 EXTRACT_DONE city=lankaran start=2026-11-01 end=2026-11-03 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:25:01,218 INFO w5 DQ run_id=2026-11-03__20261219T192501 city=mingachevir check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:01,219 INFO w5 DQ run_id=2026-11-03__20261219T192501 city=mingachevir check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:01,219 INFO w5 DQ run_id=2026-11-03__20261219T192501 city=mingachevir check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:01,219 INFO w5 DQ run_id=2026-11-03__20261219T192501 city=mingachevir check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:01,220 INFO w5 DQ run_id=2026-11-03__20261219T192501 city=mingachevir check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:01,220 INFO w5 DQ run_id=2026-11-03__20261219T192501 city=mingachevir check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:01,220 INFO w5 DQ run_id=2026-11-03__20261219T192501 city=mingachevir check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:01,309 INFO w5 VALIDATE_DONE city=mingachevir window=2026-11-01..2026-11-03 clean_rows=72 quarantined_rows=0
+2026-12-19 23:25:01,321 INFO w5 DQ run_id=2026-11-03__20261219T192501 city=nakhchivan check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:01,322 INFO w5 DQ run_id=2026-11-03__20261219T192501 city=nakhchivan check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:01,322 INFO w5 DQ run_id=2026-11-03__20261219T192501 city=nakhchivan check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:01,322 INFO w5 DQ run_id=2026-11-03__20261219T192501 city=nakhchivan check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:01,322 INFO w5 DQ run_id=2026-11-03__20261219T192501 city=nakhchivan check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:01,322 INFO w5 DQ run_id=2026-11-03__20261219T192501 city=nakhchivan check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:01,323 INFO w5 DQ run_id=2026-11-03__20261219T192501 city=nakhchivan check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:01,325 INFO w5 VALIDATE_DONE city=nakhchivan window=2026-11-01..2026-11-03 clean_rows=72 quarantined_rows=0
+2026-12-19 23:25:01,337 INFO w5 DQ run_id=2026-11-03__20261219T192501 city=lankaran check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:01,337 INFO w5 DQ run_id=2026-11-03__20261219T192501 city=lankaran check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:01,338 INFO w5 DQ run_id=2026-11-03__20261219T192501 city=lankaran check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:01,338 INFO w5 DQ run_id=2026-11-03__20261219T192501 city=lankaran check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:01,338 INFO w5 DQ run_id=2026-11-03__20261219T192501 city=lankaran check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:01,338 INFO w5 DQ run_id=2026-11-03__20261219T192501 city=lankaran check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:01,339 INFO w5 DQ run_id=2026-11-03__20261219T192501 city=lankaran check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:01,342 INFO w5 VALIDATE_DONE city=lankaran window=2026-11-01..2026-11-03 clean_rows=72 quarantined_rows=0
+2026-12-19 23:25:08,920 INFO w5 TRANSFORM_DONE city=mingachevir window=2026-11-01..2026-11-03 silver_rows=72 gold_rows=3 who_exceeded_days=1
+2026-12-19 23:25:08,927 INFO w5 TRANSFORM_DONE city=nakhchivan window=2026-11-01..2026-11-03 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:25:08,933 INFO w5 TRANSFORM_DONE city=lankaran window=2026-11-01..2026-11-03 silver_rows=72 gold_rows=3 who_exceeded_days=2
+2026-12-19 23:25:16,628 INFO w5 LOAD_CITY city=mingachevir silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-03
+2026-12-19 23:25:16,629 INFO w5 LOAD_CITY city=nakhchivan silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-03
+2026-12-19 23:25:16,629 INFO w5 LOAD_CITY city=lankaran silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-03
+2026-12-19 23:25:16,629 INFO w5 LOAD_DONE until=2026-11-03 silver_count 144->216 gold_count 6->9 quarantine_count 0->0
+2026-12-19 23:25:24,713 INFO w5 PLAN city=mingachevir watermark=2026-11-03 until=2026-11-04 lookback_days=2 window=2026-11-02..2026-11-04 days=3
+2026-12-19 23:25:25,088 INFO w5 REQUEST source=weather city=mingachevir start=2026-11-02 end=2026-11-04 attempt=1 status=200 ms=374
+2026-12-19 23:25:25,426 INFO w5 REQUEST source=air city=mingachevir start=2026-11-02 end=2026-11-04 attempt=1 status=200 ms=334
+2026-12-19 23:25:25,431 INFO w5 EXTRACT_DONE city=mingachevir start=2026-11-02 end=2026-11-04 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:25:25,432 INFO w5 PLAN city=nakhchivan watermark=2026-11-03 until=2026-11-04 lookback_days=2 window=2026-11-02..2026-11-04 days=3
+2026-12-19 23:25:25,605 INFO w5 REQUEST source=weather city=nakhchivan start=2026-11-02 end=2026-11-04 attempt=1 status=200 ms=172
+2026-12-19 23:25:25,720 INFO w5 REQUEST source=air city=nakhchivan start=2026-11-02 end=2026-11-04 attempt=1 status=200 ms=110
+2026-12-19 23:25:25,725 INFO w5 EXTRACT_DONE city=nakhchivan start=2026-11-02 end=2026-11-04 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:25:25,726 INFO w5 PLAN city=lankaran watermark=2026-11-03 until=2026-11-04 lookback_days=2 window=2026-11-02..2026-11-04 days=3
+2026-12-19 23:25:25,894 INFO w5 REQUEST source=weather city=lankaran start=2026-11-02 end=2026-11-04 attempt=1 status=200 ms=168
+2026-12-19 23:25:25,982 INFO w5 REQUEST source=air city=lankaran start=2026-11-02 end=2026-11-04 attempt=1 status=200 ms=84
+2026-12-19 23:25:25,989 INFO w5 EXTRACT_DONE city=lankaran start=2026-11-02 end=2026-11-04 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:25:33,598 INFO w5 DQ run_id=2026-11-04__20261219T192533 city=mingachevir check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:33,598 INFO w5 DQ run_id=2026-11-04__20261219T192533 city=mingachevir check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:33,599 INFO w5 DQ run_id=2026-11-04__20261219T192533 city=mingachevir check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:33,599 INFO w5 DQ run_id=2026-11-04__20261219T192533 city=mingachevir check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:33,599 INFO w5 DQ run_id=2026-11-04__20261219T192533 city=mingachevir check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:33,599 INFO w5 DQ run_id=2026-11-04__20261219T192533 city=mingachevir check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:33,599 INFO w5 DQ run_id=2026-11-04__20261219T192533 city=mingachevir check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:33,680 INFO w5 VALIDATE_DONE city=mingachevir window=2026-11-02..2026-11-04 clean_rows=72 quarantined_rows=0
+2026-12-19 23:25:33,693 INFO w5 DQ run_id=2026-11-04__20261219T192533 city=nakhchivan check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:33,693 INFO w5 DQ run_id=2026-11-04__20261219T192533 city=nakhchivan check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:33,693 INFO w5 DQ run_id=2026-11-04__20261219T192533 city=nakhchivan check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:33,693 INFO w5 DQ run_id=2026-11-04__20261219T192533 city=nakhchivan check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:33,693 INFO w5 DQ run_id=2026-11-04__20261219T192533 city=nakhchivan check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:33,694 INFO w5 DQ run_id=2026-11-04__20261219T192533 city=nakhchivan check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:33,694 INFO w5 DQ run_id=2026-11-04__20261219T192533 city=nakhchivan check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:33,697 INFO w5 VALIDATE_DONE city=nakhchivan window=2026-11-02..2026-11-04 clean_rows=72 quarantined_rows=0
+2026-12-19 23:25:33,709 INFO w5 DQ run_id=2026-11-04__20261219T192533 city=lankaran check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:33,709 INFO w5 DQ run_id=2026-11-04__20261219T192533 city=lankaran check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:33,709 INFO w5 DQ run_id=2026-11-04__20261219T192533 city=lankaran check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:33,710 INFO w5 DQ run_id=2026-11-04__20261219T192533 city=lankaran check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:33,710 INFO w5 DQ run_id=2026-11-04__20261219T192533 city=lankaran check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:33,710 INFO w5 DQ run_id=2026-11-04__20261219T192533 city=lankaran check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:33,710 INFO w5 DQ run_id=2026-11-04__20261219T192533 city=lankaran check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:25:33,713 INFO w5 VALIDATE_DONE city=lankaran window=2026-11-02..2026-11-04 clean_rows=72 quarantined_rows=0
+2026-12-19 23:25:41,147 INFO w5 TRANSFORM_DONE city=mingachevir window=2026-11-02..2026-11-04 silver_rows=72 gold_rows=3 who_exceeded_days=1
+2026-12-19 23:25:41,153 INFO w5 TRANSFORM_DONE city=nakhchivan window=2026-11-02..2026-11-04 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:25:41,159 INFO w5 TRANSFORM_DONE city=lankaran window=2026-11-02..2026-11-04 silver_rows=72 gold_rows=3 who_exceeded_days=3
+2026-12-19 23:25:48,649 INFO w5 LOAD_CITY city=mingachevir silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-04
+2026-12-19 23:25:48,649 INFO w5 LOAD_CITY city=nakhchivan silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-04
+2026-12-19 23:25:48,649 INFO w5 LOAD_CITY city=lankaran silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-04
+2026-12-19 23:25:48,650 INFO w5 LOAD_DONE until=2026-11-04 silver_count 216->288 gold_count 9->12 quarantine_count 0->0
+2026-12-19 23:25:56,729 INFO w5 PLAN city=mingachevir watermark=2026-11-04 until=2026-11-05 lookback_days=2 window=2026-11-03..2026-11-05 days=3
+2026-12-19 23:25:57,091 INFO w5 REQUEST source=weather city=mingachevir start=2026-11-03 end=2026-11-05 attempt=1 status=200 ms=361
+2026-12-19 23:25:57,429 INFO w5 REQUEST source=air city=mingachevir start=2026-11-03 end=2026-11-05 attempt=1 status=200 ms=331
+2026-12-19 23:25:57,434 INFO w5 EXTRACT_DONE city=mingachevir start=2026-11-03 end=2026-11-05 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:25:57,436 INFO w5 PLAN city=nakhchivan watermark=2026-11-04 until=2026-11-05 lookback_days=2 window=2026-11-03..2026-11-05 days=3
+2026-12-19 23:25:57,664 INFO w5 REQUEST source=weather city=nakhchivan start=2026-11-03 end=2026-11-05 attempt=1 status=200 ms=227
+2026-12-19 23:25:57,755 INFO w5 REQUEST source=air city=nakhchivan start=2026-11-03 end=2026-11-05 attempt=1 status=200 ms=83
+2026-12-19 23:25:57,759 INFO w5 EXTRACT_DONE city=nakhchivan start=2026-11-03 end=2026-11-05 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:25:57,760 INFO w5 PLAN city=lankaran watermark=2026-11-04 until=2026-11-05 lookback_days=2 window=2026-11-03..2026-11-05 days=3
+2026-12-19 23:25:57,939 INFO w5 REQUEST source=weather city=lankaran start=2026-11-03 end=2026-11-05 attempt=1 status=200 ms=178
+2026-12-19 23:25:58,031 INFO w5 REQUEST source=air city=lankaran start=2026-11-03 end=2026-11-05 attempt=1 status=200 ms=85
+2026-12-19 23:25:58,037 INFO w5 EXTRACT_DONE city=lankaran start=2026-11-03 end=2026-11-05 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:26:05,637 INFO w5 DQ run_id=2026-11-05__20261219T192605 city=mingachevir check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:05,637 INFO w5 DQ run_id=2026-11-05__20261219T192605 city=mingachevir check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:05,638 INFO w5 DQ run_id=2026-11-05__20261219T192605 city=mingachevir check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:05,638 INFO w5 DQ run_id=2026-11-05__20261219T192605 city=mingachevir check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:05,638 INFO w5 DQ run_id=2026-11-05__20261219T192605 city=mingachevir check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:05,638 INFO w5 DQ run_id=2026-11-05__20261219T192605 city=mingachevir check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:05,638 INFO w5 DQ run_id=2026-11-05__20261219T192605 city=mingachevir check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:05,721 INFO w5 VALIDATE_DONE city=mingachevir window=2026-11-03..2026-11-05 clean_rows=72 quarantined_rows=0
+2026-12-19 23:26:05,733 INFO w5 DQ run_id=2026-11-05__20261219T192605 city=nakhchivan check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:05,734 INFO w5 DQ run_id=2026-11-05__20261219T192605 city=nakhchivan check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:05,734 INFO w5 DQ run_id=2026-11-05__20261219T192605 city=nakhchivan check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:05,734 INFO w5 DQ run_id=2026-11-05__20261219T192605 city=nakhchivan check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:05,734 INFO w5 DQ run_id=2026-11-05__20261219T192605 city=nakhchivan check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:05,735 INFO w5 DQ run_id=2026-11-05__20261219T192605 city=nakhchivan check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:05,735 INFO w5 DQ run_id=2026-11-05__20261219T192605 city=nakhchivan check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:05,739 INFO w5 VALIDATE_DONE city=nakhchivan window=2026-11-03..2026-11-05 clean_rows=72 quarantined_rows=0
+2026-12-19 23:26:05,751 INFO w5 DQ run_id=2026-11-05__20261219T192605 city=lankaran check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:05,751 INFO w5 DQ run_id=2026-11-05__20261219T192605 city=lankaran check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:05,751 INFO w5 DQ run_id=2026-11-05__20261219T192605 city=lankaran check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:05,752 INFO w5 DQ run_id=2026-11-05__20261219T192605 city=lankaran check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:05,752 INFO w5 DQ run_id=2026-11-05__20261219T192605 city=lankaran check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:05,752 INFO w5 DQ run_id=2026-11-05__20261219T192605 city=lankaran check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:05,752 INFO w5 DQ run_id=2026-11-05__20261219T192605 city=lankaran check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:05,755 INFO w5 VALIDATE_DONE city=lankaran window=2026-11-03..2026-11-05 clean_rows=72 quarantined_rows=0
+2026-12-19 23:26:13,583 INFO w5 TRANSFORM_DONE city=mingachevir window=2026-11-03..2026-11-05 silver_rows=72 gold_rows=3 who_exceeded_days=1
+2026-12-19 23:26:13,590 INFO w5 TRANSFORM_DONE city=nakhchivan window=2026-11-03..2026-11-05 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:26:13,596 INFO w5 TRANSFORM_DONE city=lankaran window=2026-11-03..2026-11-05 silver_rows=72 gold_rows=3 who_exceeded_days=2
+2026-12-19 23:26:21,167 INFO w5 LOAD_CITY city=mingachevir silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-05
+2026-12-19 23:26:21,167 INFO w5 LOAD_CITY city=nakhchivan silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-05
+2026-12-19 23:26:21,168 INFO w5 LOAD_CITY city=lankaran silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-05
+2026-12-19 23:26:21,168 INFO w5 LOAD_DONE until=2026-11-05 silver_count 288->360 gold_count 12->15 quarantine_count 0->0
+2026-12-19 23:26:29,306 INFO w5 PLAN city=mingachevir watermark=2026-11-05 until=2026-11-06 lookback_days=2 window=2026-11-04..2026-11-06 days=3
+2026-12-19 23:26:29,637 INFO w5 REQUEST source=weather city=mingachevir start=2026-11-04 end=2026-11-06 attempt=1 status=200 ms=330
+2026-12-19 23:26:29,977 INFO w5 REQUEST source=air city=mingachevir start=2026-11-04 end=2026-11-06 attempt=1 status=200 ms=335
+2026-12-19 23:26:29,984 INFO w5 EXTRACT_DONE city=mingachevir start=2026-11-04 end=2026-11-06 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:26:29,986 INFO w5 PLAN city=nakhchivan watermark=2026-11-05 until=2026-11-06 lookback_days=2 window=2026-11-04..2026-11-06 days=3
+2026-12-19 23:26:30,164 INFO w5 REQUEST source=weather city=nakhchivan start=2026-11-04 end=2026-11-06 attempt=1 status=200 ms=177
+2026-12-19 23:26:30,260 INFO w5 REQUEST source=air city=nakhchivan start=2026-11-04 end=2026-11-06 attempt=1 status=200 ms=91
+2026-12-19 23:26:30,262 INFO w5 EXTRACT_DONE city=nakhchivan start=2026-11-04 end=2026-11-06 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:26:30,263 INFO w5 PLAN city=lankaran watermark=2026-11-05 until=2026-11-06 lookback_days=2 window=2026-11-04..2026-11-06 days=3
+2026-12-19 23:26:30,452 INFO w5 REQUEST source=weather city=lankaran start=2026-11-04 end=2026-11-06 attempt=1 status=200 ms=188
+2026-12-19 23:26:30,542 INFO w5 REQUEST source=air city=lankaran start=2026-11-04 end=2026-11-06 attempt=1 status=200 ms=83
+2026-12-19 23:26:30,544 INFO w5 EXTRACT_DONE city=lankaran start=2026-11-04 end=2026-11-06 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:26:38,915 INFO w5 DQ run_id=2026-11-06__20261219T192638 city=mingachevir check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:38,916 INFO w5 DQ run_id=2026-11-06__20261219T192638 city=mingachevir check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:38,916 INFO w5 DQ run_id=2026-11-06__20261219T192638 city=mingachevir check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:38,916 INFO w5 DQ run_id=2026-11-06__20261219T192638 city=mingachevir check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:38,916 INFO w5 DQ run_id=2026-11-06__20261219T192638 city=mingachevir check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:38,916 INFO w5 DQ run_id=2026-11-06__20261219T192638 city=mingachevir check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:38,917 INFO w5 DQ run_id=2026-11-06__20261219T192638 city=mingachevir check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:39,018 INFO w5 VALIDATE_DONE city=mingachevir window=2026-11-04..2026-11-06 clean_rows=72 quarantined_rows=0
+2026-12-19 23:26:39,031 INFO w5 DQ run_id=2026-11-06__20261219T192638 city=nakhchivan check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:39,031 INFO w5 DQ run_id=2026-11-06__20261219T192638 city=nakhchivan check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:39,031 INFO w5 DQ run_id=2026-11-06__20261219T192638 city=nakhchivan check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:39,032 INFO w5 DQ run_id=2026-11-06__20261219T192638 city=nakhchivan check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:39,032 INFO w5 DQ run_id=2026-11-06__20261219T192638 city=nakhchivan check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:39,032 INFO w5 DQ run_id=2026-11-06__20261219T192638 city=nakhchivan check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:39,032 INFO w5 DQ run_id=2026-11-06__20261219T192638 city=nakhchivan check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:39,036 INFO w5 VALIDATE_DONE city=nakhchivan window=2026-11-04..2026-11-06 clean_rows=72 quarantined_rows=0
+2026-12-19 23:26:39,048 INFO w5 DQ run_id=2026-11-06__20261219T192638 city=lankaran check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:39,048 INFO w5 DQ run_id=2026-11-06__20261219T192638 city=lankaran check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:39,048 INFO w5 DQ run_id=2026-11-06__20261219T192638 city=lankaran check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:39,048 INFO w5 DQ run_id=2026-11-06__20261219T192638 city=lankaran check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:39,049 INFO w5 DQ run_id=2026-11-06__20261219T192638 city=lankaran check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:39,049 INFO w5 DQ run_id=2026-11-06__20261219T192638 city=lankaran check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:39,049 INFO w5 DQ run_id=2026-11-06__20261219T192638 city=lankaran check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:26:39,052 INFO w5 VALIDATE_DONE city=lankaran window=2026-11-04..2026-11-06 clean_rows=72 quarantined_rows=0
+2026-12-19 23:26:46,709 INFO w5 TRANSFORM_DONE city=mingachevir window=2026-11-04..2026-11-06 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:26:46,715 INFO w5 TRANSFORM_DONE city=nakhchivan window=2026-11-04..2026-11-06 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:26:46,721 INFO w5 TRANSFORM_DONE city=lankaran window=2026-11-04..2026-11-06 silver_rows=72 gold_rows=3 who_exceeded_days=1
+2026-12-19 23:26:54,294 INFO w5 LOAD_CITY city=mingachevir silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-06
+2026-12-19 23:26:54,294 INFO w5 LOAD_CITY city=nakhchivan silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-06
+2026-12-19 23:26:54,295 INFO w5 LOAD_CITY city=lankaran silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-06
+2026-12-19 23:26:54,295 INFO w5 LOAD_DONE until=2026-11-06 silver_count 360->432 gold_count 15->18 quarantine_count 0->0
+2026-12-19 23:27:02,342 INFO w5 PLAN city=mingachevir watermark=2026-11-06 until=2026-11-07 lookback_days=2 window=2026-11-05..2026-11-07 days=3
+2026-12-19 23:27:02,759 INFO w5 REQUEST source=weather city=mingachevir start=2026-11-05 end=2026-11-07 attempt=1 status=200 ms=416
+2026-12-19 23:27:03,119 INFO w5 REQUEST source=air city=mingachevir start=2026-11-05 end=2026-11-07 attempt=1 status=200 ms=350
+2026-12-19 23:27:03,131 INFO w5 EXTRACT_DONE city=mingachevir start=2026-11-05 end=2026-11-07 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:27:03,132 INFO w5 PLAN city=nakhchivan watermark=2026-11-06 until=2026-11-07 lookback_days=2 window=2026-11-05..2026-11-07 days=3
+2026-12-19 23:27:03,323 INFO w5 REQUEST source=weather city=nakhchivan start=2026-11-05 end=2026-11-07 attempt=1 status=200 ms=189
+2026-12-19 23:27:03,414 INFO w5 REQUEST source=air city=nakhchivan start=2026-11-05 end=2026-11-07 attempt=1 status=200 ms=82
+2026-12-19 23:27:03,423 INFO w5 EXTRACT_DONE city=nakhchivan start=2026-11-05 end=2026-11-07 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:27:03,426 INFO w5 PLAN city=lankaran watermark=2026-11-06 until=2026-11-07 lookback_days=2 window=2026-11-05..2026-11-07 days=3
+2026-12-19 23:27:03,622 INFO w5 REQUEST source=weather city=lankaran start=2026-11-05 end=2026-11-07 attempt=1 status=200 ms=194
+2026-12-19 23:27:03,710 INFO w5 REQUEST source=air city=lankaran start=2026-11-05 end=2026-11-07 attempt=1 status=200 ms=82
+2026-12-19 23:27:03,719 INFO w5 EXTRACT_DONE city=lankaran start=2026-11-05 end=2026-11-07 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:27:11,310 INFO w5 DQ run_id=2026-11-07__20261219T192711 city=mingachevir check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:11,310 INFO w5 DQ run_id=2026-11-07__20261219T192711 city=mingachevir check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:11,310 INFO w5 DQ run_id=2026-11-07__20261219T192711 city=mingachevir check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:11,311 INFO w5 DQ run_id=2026-11-07__20261219T192711 city=mingachevir check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:11,311 INFO w5 DQ run_id=2026-11-07__20261219T192711 city=mingachevir check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:11,311 INFO w5 DQ run_id=2026-11-07__20261219T192711 city=mingachevir check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:11,311 INFO w5 DQ run_id=2026-11-07__20261219T192711 city=mingachevir check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:11,396 INFO w5 VALIDATE_DONE city=mingachevir window=2026-11-05..2026-11-07 clean_rows=72 quarantined_rows=0
+2026-12-19 23:27:11,409 INFO w5 DQ run_id=2026-11-07__20261219T192711 city=nakhchivan check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:11,409 INFO w5 DQ run_id=2026-11-07__20261219T192711 city=nakhchivan check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:11,409 INFO w5 DQ run_id=2026-11-07__20261219T192711 city=nakhchivan check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:11,409 INFO w5 DQ run_id=2026-11-07__20261219T192711 city=nakhchivan check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:11,409 INFO w5 DQ run_id=2026-11-07__20261219T192711 city=nakhchivan check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:11,410 INFO w5 DQ run_id=2026-11-07__20261219T192711 city=nakhchivan check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:11,410 INFO w5 DQ run_id=2026-11-07__20261219T192711 city=nakhchivan check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:11,413 INFO w5 VALIDATE_DONE city=nakhchivan window=2026-11-05..2026-11-07 clean_rows=72 quarantined_rows=0
+2026-12-19 23:27:11,423 INFO w5 DQ run_id=2026-11-07__20261219T192711 city=lankaran check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:11,424 INFO w5 DQ run_id=2026-11-07__20261219T192711 city=lankaran check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:11,424 INFO w5 DQ run_id=2026-11-07__20261219T192711 city=lankaran check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:11,424 INFO w5 DQ run_id=2026-11-07__20261219T192711 city=lankaran check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:11,424 INFO w5 DQ run_id=2026-11-07__20261219T192711 city=lankaran check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:11,424 INFO w5 DQ run_id=2026-11-07__20261219T192711 city=lankaran check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:11,425 INFO w5 DQ run_id=2026-11-07__20261219T192711 city=lankaran check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:11,427 INFO w5 VALIDATE_DONE city=lankaran window=2026-11-05..2026-11-07 clean_rows=72 quarantined_rows=0
+2026-12-19 23:27:19,024 INFO w5 TRANSFORM_DONE city=mingachevir window=2026-11-05..2026-11-07 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:27:19,032 INFO w5 TRANSFORM_DONE city=nakhchivan window=2026-11-05..2026-11-07 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:27:19,041 INFO w5 TRANSFORM_DONE city=lankaran window=2026-11-05..2026-11-07 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:27:26,583 INFO w5 LOAD_CITY city=mingachevir silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-07
+2026-12-19 23:27:26,584 INFO w5 LOAD_CITY city=nakhchivan silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-07
+2026-12-19 23:27:26,584 INFO w5 LOAD_CITY city=lankaran silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-07
+2026-12-19 23:27:26,585 INFO w5 LOAD_DONE until=2026-11-07 silver_count 432->504 gold_count 18->21 quarantine_count 0->0
+2026-12-19 23:27:34,737 INFO w5 PLAN city=mingachevir watermark=2026-11-07 until=2026-11-08 lookback_days=2 window=2026-11-06..2026-11-08 days=3
+2026-12-19 23:27:35,079 INFO w5 REQUEST source=weather city=mingachevir start=2026-11-06 end=2026-11-08 attempt=1 status=200 ms=342
+2026-12-19 23:27:35,417 INFO w5 REQUEST source=air city=mingachevir start=2026-11-06 end=2026-11-08 attempt=1 status=200 ms=328
+2026-12-19 23:27:35,424 INFO w5 EXTRACT_DONE city=mingachevir start=2026-11-06 end=2026-11-08 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:27:35,425 INFO w5 PLAN city=nakhchivan watermark=2026-11-07 until=2026-11-08 lookback_days=2 window=2026-11-06..2026-11-08 days=3
+2026-12-19 23:27:35,561 INFO w5 REQUEST source=weather city=nakhchivan start=2026-11-06 end=2026-11-08 attempt=1 status=200 ms=134
+2026-12-19 23:27:35,662 INFO w5 REQUEST source=air city=nakhchivan start=2026-11-06 end=2026-11-08 attempt=1 status=200 ms=92
+2026-12-19 23:27:35,669 INFO w5 EXTRACT_DONE city=nakhchivan start=2026-11-06 end=2026-11-08 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:27:35,671 INFO w5 PLAN city=lankaran watermark=2026-11-07 until=2026-11-08 lookback_days=2 window=2026-11-06..2026-11-08 days=3
+2026-12-19 23:27:35,917 INFO w5 REQUEST source=weather city=lankaran start=2026-11-06 end=2026-11-08 attempt=1 status=200 ms=245
+2026-12-19 23:27:36,011 INFO w5 REQUEST source=air city=lankaran start=2026-11-06 end=2026-11-08 attempt=1 status=200 ms=85
+2026-12-19 23:27:36,019 INFO w5 EXTRACT_DONE city=lankaran start=2026-11-06 end=2026-11-08 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:27:43,574 INFO w5 DQ run_id=2026-11-08__20261219T192743 city=mingachevir check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:43,575 INFO w5 DQ run_id=2026-11-08__20261219T192743 city=mingachevir check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:43,575 INFO w5 DQ run_id=2026-11-08__20261219T192743 city=mingachevir check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:43,575 INFO w5 DQ run_id=2026-11-08__20261219T192743 city=mingachevir check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:43,576 INFO w5 DQ run_id=2026-11-08__20261219T192743 city=mingachevir check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:43,576 INFO w5 DQ run_id=2026-11-08__20261219T192743 city=mingachevir check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:43,576 INFO w5 DQ run_id=2026-11-08__20261219T192743 city=mingachevir check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:43,647 INFO w5 VALIDATE_DONE city=mingachevir window=2026-11-06..2026-11-08 clean_rows=72 quarantined_rows=0
+2026-12-19 23:27:43,661 INFO w5 DQ run_id=2026-11-08__20261219T192743 city=nakhchivan check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:43,661 INFO w5 DQ run_id=2026-11-08__20261219T192743 city=nakhchivan check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:43,661 INFO w5 DQ run_id=2026-11-08__20261219T192743 city=nakhchivan check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:43,661 INFO w5 DQ run_id=2026-11-08__20261219T192743 city=nakhchivan check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:43,662 INFO w5 DQ run_id=2026-11-08__20261219T192743 city=nakhchivan check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:43,662 INFO w5 DQ run_id=2026-11-08__20261219T192743 city=nakhchivan check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:43,662 INFO w5 DQ run_id=2026-11-08__20261219T192743 city=nakhchivan check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:43,665 INFO w5 VALIDATE_DONE city=nakhchivan window=2026-11-06..2026-11-08 clean_rows=72 quarantined_rows=0
+2026-12-19 23:27:43,676 INFO w5 DQ run_id=2026-11-08__20261219T192743 city=lankaran check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:43,676 INFO w5 DQ run_id=2026-11-08__20261219T192743 city=lankaran check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:43,676 INFO w5 DQ run_id=2026-11-08__20261219T192743 city=lankaran check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:43,677 INFO w5 DQ run_id=2026-11-08__20261219T192743 city=lankaran check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:43,677 INFO w5 DQ run_id=2026-11-08__20261219T192743 city=lankaran check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:43,677 INFO w5 DQ run_id=2026-11-08__20261219T192743 city=lankaran check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:43,677 INFO w5 DQ run_id=2026-11-08__20261219T192743 city=lankaran check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:27:43,680 INFO w5 VALIDATE_DONE city=lankaran window=2026-11-06..2026-11-08 clean_rows=72 quarantined_rows=0
+2026-12-19 23:27:51,385 INFO w5 TRANSFORM_DONE city=mingachevir window=2026-11-06..2026-11-08 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:27:51,391 INFO w5 TRANSFORM_DONE city=nakhchivan window=2026-11-06..2026-11-08 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:27:51,397 INFO w5 TRANSFORM_DONE city=lankaran window=2026-11-06..2026-11-08 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:27:58,924 INFO w5 LOAD_CITY city=mingachevir silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-08
+2026-12-19 23:27:58,924 INFO w5 LOAD_CITY city=nakhchivan silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-08
+2026-12-19 23:27:58,924 INFO w5 LOAD_CITY city=lankaran silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-08
+2026-12-19 23:27:58,925 INFO w5 LOAD_DONE until=2026-11-08 silver_count 504->576 gold_count 21->24 quarantine_count 0->0
+2026-12-19 23:28:07,079 INFO w5 PLAN city=mingachevir watermark=2026-11-08 until=2026-11-09 lookback_days=2 window=2026-11-07..2026-11-09 days=3
+2026-12-19 23:28:07,426 INFO w5 REQUEST source=weather city=mingachevir start=2026-11-07 end=2026-11-09 attempt=1 status=200 ms=346
+2026-12-19 23:28:07,782 INFO w5 REQUEST source=air city=mingachevir start=2026-11-07 end=2026-11-09 attempt=1 status=200 ms=348
+2026-12-19 23:28:07,789 INFO w5 EXTRACT_DONE city=mingachevir start=2026-11-07 end=2026-11-09 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:28:07,790 INFO w5 PLAN city=nakhchivan watermark=2026-11-08 until=2026-11-09 lookback_days=2 window=2026-11-07..2026-11-09 days=3
+2026-12-19 23:28:07,987 INFO w5 REQUEST source=weather city=nakhchivan start=2026-11-07 end=2026-11-09 attempt=1 status=200 ms=195
+2026-12-19 23:28:08,081 INFO w5 REQUEST source=air city=nakhchivan start=2026-11-07 end=2026-11-09 attempt=1 status=200 ms=85
+2026-12-19 23:28:08,088 INFO w5 EXTRACT_DONE city=nakhchivan start=2026-11-07 end=2026-11-09 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:28:08,089 INFO w5 PLAN city=lankaran watermark=2026-11-08 until=2026-11-09 lookback_days=2 window=2026-11-07..2026-11-09 days=3
+2026-12-19 23:28:08,271 INFO w5 REQUEST source=weather city=lankaran start=2026-11-07 end=2026-11-09 attempt=1 status=200 ms=181
+2026-12-19 23:28:08,364 INFO w5 REQUEST source=air city=lankaran start=2026-11-07 end=2026-11-09 attempt=1 status=200 ms=86
+2026-12-19 23:28:08,370 INFO w5 EXTRACT_DONE city=lankaran start=2026-11-07 end=2026-11-09 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:28:16,011 INFO w5 DQ run_id=2026-11-09__20261219T192815 city=mingachevir check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:16,012 INFO w5 DQ run_id=2026-11-09__20261219T192815 city=mingachevir check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:16,012 INFO w5 DQ run_id=2026-11-09__20261219T192815 city=mingachevir check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:16,012 INFO w5 DQ run_id=2026-11-09__20261219T192815 city=mingachevir check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:16,012 INFO w5 DQ run_id=2026-11-09__20261219T192815 city=mingachevir check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:16,012 INFO w5 DQ run_id=2026-11-09__20261219T192815 city=mingachevir check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:16,013 INFO w5 DQ run_id=2026-11-09__20261219T192815 city=mingachevir check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:16,089 INFO w5 VALIDATE_DONE city=mingachevir window=2026-11-07..2026-11-09 clean_rows=72 quarantined_rows=0
+2026-12-19 23:28:16,101 INFO w5 DQ run_id=2026-11-09__20261219T192815 city=nakhchivan check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:16,101 INFO w5 DQ run_id=2026-11-09__20261219T192815 city=nakhchivan check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:16,102 INFO w5 DQ run_id=2026-11-09__20261219T192815 city=nakhchivan check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:16,102 INFO w5 DQ run_id=2026-11-09__20261219T192815 city=nakhchivan check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:16,102 INFO w5 DQ run_id=2026-11-09__20261219T192815 city=nakhchivan check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:16,102 INFO w5 DQ run_id=2026-11-09__20261219T192815 city=nakhchivan check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:16,102 INFO w5 DQ run_id=2026-11-09__20261219T192815 city=nakhchivan check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:16,106 INFO w5 VALIDATE_DONE city=nakhchivan window=2026-11-07..2026-11-09 clean_rows=72 quarantined_rows=0
+2026-12-19 23:28:16,118 INFO w5 DQ run_id=2026-11-09__20261219T192815 city=lankaran check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:16,119 INFO w5 DQ run_id=2026-11-09__20261219T192815 city=lankaran check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:16,119 INFO w5 DQ run_id=2026-11-09__20261219T192815 city=lankaran check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:16,119 INFO w5 DQ run_id=2026-11-09__20261219T192815 city=lankaran check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:16,119 INFO w5 DQ run_id=2026-11-09__20261219T192815 city=lankaran check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:16,120 INFO w5 DQ run_id=2026-11-09__20261219T192815 city=lankaran check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:16,120 INFO w5 DQ run_id=2026-11-09__20261219T192815 city=lankaran check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:16,123 INFO w5 VALIDATE_DONE city=lankaran window=2026-11-07..2026-11-09 clean_rows=72 quarantined_rows=0
+2026-12-19 23:28:23,607 INFO w5 TRANSFORM_DONE city=mingachevir window=2026-11-07..2026-11-09 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:28:23,614 INFO w5 TRANSFORM_DONE city=nakhchivan window=2026-11-07..2026-11-09 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:28:23,620 INFO w5 TRANSFORM_DONE city=lankaran window=2026-11-07..2026-11-09 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:28:31,190 INFO w5 LOAD_CITY city=mingachevir silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-09
+2026-12-19 23:28:31,191 INFO w5 LOAD_CITY city=nakhchivan silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-09
+2026-12-19 23:28:31,191 INFO w5 LOAD_CITY city=lankaran silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-09
+2026-12-19 23:28:31,192 INFO w5 LOAD_DONE until=2026-11-09 silver_count 576->648 gold_count 24->27 quarantine_count 0->0
+2026-12-19 23:28:39,430 INFO w5 PLAN city=mingachevir watermark=2026-11-09 until=2026-11-10 lookback_days=2 window=2026-11-08..2026-11-10 days=3
+2026-12-19 23:28:39,847 INFO w5 REQUEST source=weather city=mingachevir start=2026-11-08 end=2026-11-10 attempt=1 status=200 ms=416
+2026-12-19 23:28:40,238 INFO w5 REQUEST source=air city=mingachevir start=2026-11-08 end=2026-11-10 attempt=1 status=200 ms=383
+2026-12-19 23:28:40,242 INFO w5 EXTRACT_DONE city=mingachevir start=2026-11-08 end=2026-11-10 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:28:40,243 INFO w5 PLAN city=nakhchivan watermark=2026-11-09 until=2026-11-10 lookback_days=2 window=2026-11-08..2026-11-10 days=3
+2026-12-19 23:28:40,451 INFO w5 REQUEST source=weather city=nakhchivan start=2026-11-08 end=2026-11-10 attempt=1 status=200 ms=206
+2026-12-19 23:28:40,544 INFO w5 REQUEST source=air city=nakhchivan start=2026-11-08 end=2026-11-10 attempt=1 status=200 ms=88
+2026-12-19 23:28:40,550 INFO w5 EXTRACT_DONE city=nakhchivan start=2026-11-08 end=2026-11-10 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:28:40,551 INFO w5 PLAN city=lankaran watermark=2026-11-09 until=2026-11-10 lookback_days=2 window=2026-11-08..2026-11-10 days=3
+2026-12-19 23:28:40,753 INFO w5 REQUEST source=weather city=lankaran start=2026-11-08 end=2026-11-10 attempt=1 status=200 ms=200
+2026-12-19 23:28:40,843 INFO w5 REQUEST source=air city=lankaran start=2026-11-08 end=2026-11-10 attempt=1 status=200 ms=87
+2026-12-19 23:28:40,848 INFO w5 EXTRACT_DONE city=lankaran start=2026-11-08 end=2026-11-10 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:28:48,407 INFO w5 DQ run_id=2026-11-10__20261219T192848 city=mingachevir check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:48,408 INFO w5 DQ run_id=2026-11-10__20261219T192848 city=mingachevir check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:48,408 INFO w5 DQ run_id=2026-11-10__20261219T192848 city=mingachevir check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:48,408 INFO w5 DQ run_id=2026-11-10__20261219T192848 city=mingachevir check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:48,408 INFO w5 DQ run_id=2026-11-10__20261219T192848 city=mingachevir check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:48,408 INFO w5 DQ run_id=2026-11-10__20261219T192848 city=mingachevir check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:48,409 INFO w5 DQ run_id=2026-11-10__20261219T192848 city=mingachevir check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:48,483 INFO w5 VALIDATE_DONE city=mingachevir window=2026-11-08..2026-11-10 clean_rows=72 quarantined_rows=0
+2026-12-19 23:28:48,496 INFO w5 DQ run_id=2026-11-10__20261219T192848 city=nakhchivan check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:48,496 INFO w5 DQ run_id=2026-11-10__20261219T192848 city=nakhchivan check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:48,496 INFO w5 DQ run_id=2026-11-10__20261219T192848 city=nakhchivan check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:48,497 INFO w5 DQ run_id=2026-11-10__20261219T192848 city=nakhchivan check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:48,497 INFO w5 DQ run_id=2026-11-10__20261219T192848 city=nakhchivan check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:48,497 INFO w5 DQ run_id=2026-11-10__20261219T192848 city=nakhchivan check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:48,497 INFO w5 DQ run_id=2026-11-10__20261219T192848 city=nakhchivan check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:48,500 INFO w5 VALIDATE_DONE city=nakhchivan window=2026-11-08..2026-11-10 clean_rows=72 quarantined_rows=0
+2026-12-19 23:28:48,512 INFO w5 DQ run_id=2026-11-10__20261219T192848 city=lankaran check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:48,513 INFO w5 DQ run_id=2026-11-10__20261219T192848 city=lankaran check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:48,513 INFO w5 DQ run_id=2026-11-10__20261219T192848 city=lankaran check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:48,513 INFO w5 DQ run_id=2026-11-10__20261219T192848 city=lankaran check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:48,513 INFO w5 DQ run_id=2026-11-10__20261219T192848 city=lankaran check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:48,514 INFO w5 DQ run_id=2026-11-10__20261219T192848 city=lankaran check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:48,514 INFO w5 DQ run_id=2026-11-10__20261219T192848 city=lankaran check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:28:48,517 INFO w5 VALIDATE_DONE city=lankaran window=2026-11-08..2026-11-10 clean_rows=72 quarantined_rows=0
+2026-12-19 23:28:55,957 INFO w5 TRANSFORM_DONE city=mingachevir window=2026-11-08..2026-11-10 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:28:55,964 INFO w5 TRANSFORM_DONE city=nakhchivan window=2026-11-08..2026-11-10 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:28:55,971 INFO w5 TRANSFORM_DONE city=lankaran window=2026-11-08..2026-11-10 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:29:03,399 INFO w5 LOAD_CITY city=mingachevir silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-10
+2026-12-19 23:29:03,400 INFO w5 LOAD_CITY city=nakhchivan silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-10
+2026-12-19 23:29:03,400 INFO w5 LOAD_CITY city=lankaran silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-10
+2026-12-19 23:29:03,400 INFO w5 LOAD_DONE until=2026-11-10 silver_count 648->720 gold_count 27->30 quarantine_count 0->0
+2026-12-19 23:29:11,449 INFO w5 PLAN city=mingachevir watermark=2026-11-10 until=2026-11-11 lookback_days=2 window=2026-11-09..2026-11-11 days=3
+2026-12-19 23:29:11,777 INFO w5 REQUEST source=weather city=mingachevir start=2026-11-09 end=2026-11-11 attempt=1 status=200 ms=327
+2026-12-19 23:29:12,129 INFO w5 REQUEST source=air city=mingachevir start=2026-11-09 end=2026-11-11 attempt=1 status=200 ms=350
+2026-12-19 23:29:12,132 INFO w5 EXTRACT_DONE city=mingachevir start=2026-11-09 end=2026-11-11 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:29:12,133 INFO w5 PLAN city=nakhchivan watermark=2026-11-10 until=2026-11-11 lookback_days=2 window=2026-11-09..2026-11-11 days=3
+2026-12-19 23:29:12,262 INFO w5 REQUEST source=weather city=nakhchivan start=2026-11-09 end=2026-11-11 attempt=1 status=200 ms=128
+2026-12-19 23:29:12,352 INFO w5 REQUEST source=air city=nakhchivan start=2026-11-09 end=2026-11-11 attempt=1 status=200 ms=84
+2026-12-19 23:29:12,358 INFO w5 EXTRACT_DONE city=nakhchivan start=2026-11-09 end=2026-11-11 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:29:12,359 INFO w5 PLAN city=lankaran watermark=2026-11-10 until=2026-11-11 lookback_days=2 window=2026-11-09..2026-11-11 days=3
+2026-12-19 23:29:12,446 INFO w5 REQUEST source=weather city=lankaran start=2026-11-09 end=2026-11-11 attempt=1 status=200 ms=86
+2026-12-19 23:29:12,538 INFO w5 REQUEST source=air city=lankaran start=2026-11-09 end=2026-11-11 attempt=1 status=200 ms=86
+2026-12-19 23:29:12,548 INFO w5 EXTRACT_DONE city=lankaran start=2026-11-09 end=2026-11-11 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:29:20,116 INFO w5 DQ run_id=2026-11-11__20261219T192920 city=mingachevir check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:20,117 INFO w5 DQ run_id=2026-11-11__20261219T192920 city=mingachevir check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:20,117 INFO w5 DQ run_id=2026-11-11__20261219T192920 city=mingachevir check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:20,117 INFO w5 DQ run_id=2026-11-11__20261219T192920 city=mingachevir check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:20,118 INFO w5 DQ run_id=2026-11-11__20261219T192920 city=mingachevir check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:20,118 INFO w5 DQ run_id=2026-11-11__20261219T192920 city=mingachevir check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:20,118 INFO w5 DQ run_id=2026-11-11__20261219T192920 city=mingachevir check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:20,204 INFO w5 VALIDATE_DONE city=mingachevir window=2026-11-09..2026-11-11 clean_rows=72 quarantined_rows=0
+2026-12-19 23:29:20,216 INFO w5 DQ run_id=2026-11-11__20261219T192920 city=nakhchivan check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:20,217 INFO w5 DQ run_id=2026-11-11__20261219T192920 city=nakhchivan check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:20,217 INFO w5 DQ run_id=2026-11-11__20261219T192920 city=nakhchivan check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:20,217 INFO w5 DQ run_id=2026-11-11__20261219T192920 city=nakhchivan check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:20,217 INFO w5 DQ run_id=2026-11-11__20261219T192920 city=nakhchivan check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:20,217 INFO w5 DQ run_id=2026-11-11__20261219T192920 city=nakhchivan check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:20,218 INFO w5 DQ run_id=2026-11-11__20261219T192920 city=nakhchivan check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:20,220 INFO w5 VALIDATE_DONE city=nakhchivan window=2026-11-09..2026-11-11 clean_rows=72 quarantined_rows=0
+2026-12-19 23:29:20,233 INFO w5 DQ run_id=2026-11-11__20261219T192920 city=lankaran check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:20,233 INFO w5 DQ run_id=2026-11-11__20261219T192920 city=lankaran check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:20,233 INFO w5 DQ run_id=2026-11-11__20261219T192920 city=lankaran check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:20,233 INFO w5 DQ run_id=2026-11-11__20261219T192920 city=lankaran check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:20,233 INFO w5 DQ run_id=2026-11-11__20261219T192920 city=lankaran check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:20,234 INFO w5 DQ run_id=2026-11-11__20261219T192920 city=lankaran check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:20,234 INFO w5 DQ run_id=2026-11-11__20261219T192920 city=lankaran check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:20,236 INFO w5 VALIDATE_DONE city=lankaran window=2026-11-09..2026-11-11 clean_rows=72 quarantined_rows=0
+2026-12-19 23:29:27,737 INFO w5 TRANSFORM_DONE city=mingachevir window=2026-11-09..2026-11-11 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:29:27,744 INFO w5 TRANSFORM_DONE city=nakhchivan window=2026-11-09..2026-11-11 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:29:27,750 INFO w5 TRANSFORM_DONE city=lankaran window=2026-11-09..2026-11-11 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:29:35,181 INFO w5 LOAD_CITY city=mingachevir silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-11
+2026-12-19 23:29:35,182 INFO w5 LOAD_CITY city=nakhchivan silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-11
+2026-12-19 23:29:35,183 INFO w5 LOAD_CITY city=lankaran silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-11
+2026-12-19 23:29:35,183 INFO w5 LOAD_DONE until=2026-11-11 silver_count 720->792 gold_count 30->33 quarantine_count 0->0
+2026-12-19 23:29:43,263 INFO w5 PLAN city=mingachevir watermark=2026-11-11 until=2026-11-12 lookback_days=2 window=2026-11-10..2026-11-12 days=3
+2026-12-19 23:29:43,687 INFO w5 REQUEST source=weather city=mingachevir start=2026-11-10 end=2026-11-12 attempt=1 status=200 ms=423
+2026-12-19 23:29:44,033 INFO w5 REQUEST source=air city=mingachevir start=2026-11-10 end=2026-11-12 attempt=1 status=200 ms=338
+2026-12-19 23:29:44,039 INFO w5 EXTRACT_DONE city=mingachevir start=2026-11-10 end=2026-11-12 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:29:44,040 INFO w5 PLAN city=nakhchivan watermark=2026-11-11 until=2026-11-12 lookback_days=2 window=2026-11-10..2026-11-12 days=3
+2026-12-19 23:29:44,247 INFO w5 REQUEST source=weather city=nakhchivan start=2026-11-10 end=2026-11-12 attempt=1 status=200 ms=205
+2026-12-19 23:29:44,335 INFO w5 REQUEST source=air city=nakhchivan start=2026-11-10 end=2026-11-12 attempt=1 status=200 ms=81
+2026-12-19 23:29:44,343 INFO w5 EXTRACT_DONE city=nakhchivan start=2026-11-10 end=2026-11-12 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:29:44,345 INFO w5 PLAN city=lankaran watermark=2026-11-11 until=2026-11-12 lookback_days=2 window=2026-11-10..2026-11-12 days=3
+2026-12-19 23:29:44,735 INFO w5 REQUEST source=weather city=lankaran start=2026-11-10 end=2026-11-12 attempt=1 status=200 ms=388
+2026-12-19 23:29:44,825 INFO w5 REQUEST source=air city=lankaran start=2026-11-10 end=2026-11-12 attempt=1 status=200 ms=83
+2026-12-19 23:29:44,831 INFO w5 EXTRACT_DONE city=lankaran start=2026-11-10 end=2026-11-12 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:29:52,462 INFO w5 DQ run_id=2026-11-12__20261219T192952 city=mingachevir check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:52,462 INFO w5 DQ run_id=2026-11-12__20261219T192952 city=mingachevir check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:52,462 INFO w5 DQ run_id=2026-11-12__20261219T192952 city=mingachevir check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:52,463 INFO w5 DQ run_id=2026-11-12__20261219T192952 city=mingachevir check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:52,463 INFO w5 DQ run_id=2026-11-12__20261219T192952 city=mingachevir check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:52,463 INFO w5 DQ run_id=2026-11-12__20261219T192952 city=mingachevir check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:52,463 INFO w5 DQ run_id=2026-11-12__20261219T192952 city=mingachevir check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:52,538 INFO w5 VALIDATE_DONE city=mingachevir window=2026-11-10..2026-11-12 clean_rows=72 quarantined_rows=0
+2026-12-19 23:29:52,551 INFO w5 DQ run_id=2026-11-12__20261219T192952 city=nakhchivan check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:52,552 INFO w5 DQ run_id=2026-11-12__20261219T192952 city=nakhchivan check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:52,552 INFO w5 DQ run_id=2026-11-12__20261219T192952 city=nakhchivan check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:52,552 INFO w5 DQ run_id=2026-11-12__20261219T192952 city=nakhchivan check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:52,552 INFO w5 DQ run_id=2026-11-12__20261219T192952 city=nakhchivan check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:52,553 INFO w5 DQ run_id=2026-11-12__20261219T192952 city=nakhchivan check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:52,553 INFO w5 DQ run_id=2026-11-12__20261219T192952 city=nakhchivan check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:52,556 INFO w5 VALIDATE_DONE city=nakhchivan window=2026-11-10..2026-11-12 clean_rows=72 quarantined_rows=0
+2026-12-19 23:29:52,568 INFO w5 DQ run_id=2026-11-12__20261219T192952 city=lankaran check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:52,568 INFO w5 DQ run_id=2026-11-12__20261219T192952 city=lankaran check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:52,569 INFO w5 DQ run_id=2026-11-12__20261219T192952 city=lankaran check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:52,569 INFO w5 DQ run_id=2026-11-12__20261219T192952 city=lankaran check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:52,569 INFO w5 DQ run_id=2026-11-12__20261219T192952 city=lankaran check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:52,569 INFO w5 DQ run_id=2026-11-12__20261219T192952 city=lankaran check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:52,570 INFO w5 DQ run_id=2026-11-12__20261219T192952 city=lankaran check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:29:52,572 INFO w5 VALIDATE_DONE city=lankaran window=2026-11-10..2026-11-12 clean_rows=72 quarantined_rows=0
+2026-12-19 23:29:59,997 INFO w5 TRANSFORM_DONE city=mingachevir window=2026-11-10..2026-11-12 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:30:00,004 INFO w5 TRANSFORM_DONE city=nakhchivan window=2026-11-10..2026-11-12 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:30:00,011 INFO w5 TRANSFORM_DONE city=lankaran window=2026-11-10..2026-11-12 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:30:07,435 INFO w5 LOAD_CITY city=mingachevir silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-12
+2026-12-19 23:30:07,436 INFO w5 LOAD_CITY city=nakhchivan silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-12
+2026-12-19 23:30:07,436 INFO w5 LOAD_CITY city=lankaran silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-12
+2026-12-19 23:30:07,436 INFO w5 LOAD_DONE until=2026-11-12 silver_count 792->864 gold_count 33->36 quarantine_count 0->0
+2026-12-19 23:30:15,505 INFO w5 PLAN city=mingachevir watermark=2026-11-12 until=2026-11-13 lookback_days=2 window=2026-11-11..2026-11-13 days=3
+2026-12-19 23:30:15,860 INFO w5 REQUEST source=weather city=mingachevir start=2026-11-11 end=2026-11-13 attempt=1 status=200 ms=353
+2026-12-19 23:30:16,372 INFO w5 REQUEST source=air city=mingachevir start=2026-11-11 end=2026-11-13 attempt=1 status=200 ms=505
+2026-12-19 23:30:16,376 INFO w5 EXTRACT_DONE city=mingachevir start=2026-11-11 end=2026-11-13 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:30:16,377 INFO w5 PLAN city=nakhchivan watermark=2026-11-12 until=2026-11-13 lookback_days=2 window=2026-11-11..2026-11-13 days=3
+2026-12-19 23:30:16,801 INFO w5 REQUEST source=weather city=nakhchivan start=2026-11-11 end=2026-11-13 attempt=1 status=200 ms=423
+2026-12-19 23:30:16,891 INFO w5 REQUEST source=air city=nakhchivan start=2026-11-11 end=2026-11-13 attempt=1 status=200 ms=86
+2026-12-19 23:30:16,894 INFO w5 EXTRACT_DONE city=nakhchivan start=2026-11-11 end=2026-11-13 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:30:16,895 INFO w5 PLAN city=lankaran watermark=2026-11-12 until=2026-11-13 lookback_days=2 window=2026-11-11..2026-11-13 days=3
+2026-12-19 23:30:17,140 INFO w5 REQUEST source=weather city=lankaran start=2026-11-11 end=2026-11-13 attempt=1 status=200 ms=244
+2026-12-19 23:30:17,228 INFO w5 REQUEST source=air city=lankaran start=2026-11-11 end=2026-11-13 attempt=1 status=200 ms=82
+2026-12-19 23:30:17,236 INFO w5 EXTRACT_DONE city=lankaran start=2026-11-11 end=2026-11-13 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:30:24,760 INFO w5 DQ run_id=2026-11-13__20261219T193024 city=mingachevir check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:24,761 INFO w5 DQ run_id=2026-11-13__20261219T193024 city=mingachevir check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:24,761 INFO w5 DQ run_id=2026-11-13__20261219T193024 city=mingachevir check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:24,761 INFO w5 DQ run_id=2026-11-13__20261219T193024 city=mingachevir check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:24,761 INFO w5 DQ run_id=2026-11-13__20261219T193024 city=mingachevir check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:24,762 INFO w5 DQ run_id=2026-11-13__20261219T193024 city=mingachevir check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:24,762 INFO w5 DQ run_id=2026-11-13__20261219T193024 city=mingachevir check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:24,848 INFO w5 VALIDATE_DONE city=mingachevir window=2026-11-11..2026-11-13 clean_rows=72 quarantined_rows=0
+2026-12-19 23:30:24,865 INFO w5 DQ run_id=2026-11-13__20261219T193024 city=nakhchivan check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:24,865 INFO w5 DQ run_id=2026-11-13__20261219T193024 city=nakhchivan check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:24,866 INFO w5 DQ run_id=2026-11-13__20261219T193024 city=nakhchivan check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:24,866 INFO w5 DQ run_id=2026-11-13__20261219T193024 city=nakhchivan check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:24,866 INFO w5 DQ run_id=2026-11-13__20261219T193024 city=nakhchivan check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:24,866 INFO w5 DQ run_id=2026-11-13__20261219T193024 city=nakhchivan check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:24,866 INFO w5 DQ run_id=2026-11-13__20261219T193024 city=nakhchivan check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:24,869 INFO w5 VALIDATE_DONE city=nakhchivan window=2026-11-11..2026-11-13 clean_rows=72 quarantined_rows=0
+2026-12-19 23:30:24,882 INFO w5 DQ run_id=2026-11-13__20261219T193024 city=lankaran check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:24,882 INFO w5 DQ run_id=2026-11-13__20261219T193024 city=lankaran check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:24,882 INFO w5 DQ run_id=2026-11-13__20261219T193024 city=lankaran check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:24,883 INFO w5 DQ run_id=2026-11-13__20261219T193024 city=lankaran check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:24,883 INFO w5 DQ run_id=2026-11-13__20261219T193024 city=lankaran check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:24,883 INFO w5 DQ run_id=2026-11-13__20261219T193024 city=lankaran check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:24,883 INFO w5 DQ run_id=2026-11-13__20261219T193024 city=lankaran check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:24,886 INFO w5 VALIDATE_DONE city=lankaran window=2026-11-11..2026-11-13 clean_rows=72 quarantined_rows=0
+2026-12-19 23:30:32,375 INFO w5 TRANSFORM_DONE city=mingachevir window=2026-11-11..2026-11-13 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:30:32,381 INFO w5 TRANSFORM_DONE city=nakhchivan window=2026-11-11..2026-11-13 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:30:32,387 INFO w5 TRANSFORM_DONE city=lankaran window=2026-11-11..2026-11-13 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:30:39,883 INFO w5 LOAD_CITY city=mingachevir silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-13
+2026-12-19 23:30:39,884 INFO w5 LOAD_CITY city=nakhchivan silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-13
+2026-12-19 23:30:39,884 INFO w5 LOAD_CITY city=lankaran silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-13
+2026-12-19 23:30:39,884 INFO w5 LOAD_DONE until=2026-11-13 silver_count 864->936 gold_count 36->39 quarantine_count 0->0
+2026-12-19 23:30:47,909 INFO w5 PLAN city=mingachevir watermark=2026-11-13 until=2026-11-14 lookback_days=2 window=2026-11-12..2026-11-14 days=3
+2026-12-19 23:30:48,406 INFO w5 REQUEST source=weather city=mingachevir start=2026-11-12 end=2026-11-14 attempt=1 status=200 ms=494
+2026-12-19 23:30:48,768 INFO w5 REQUEST source=air city=mingachevir start=2026-11-12 end=2026-11-14 attempt=1 status=200 ms=356
+2026-12-19 23:30:48,773 INFO w5 EXTRACT_DONE city=mingachevir start=2026-11-12 end=2026-11-14 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:30:48,774 INFO w5 PLAN city=nakhchivan watermark=2026-11-13 until=2026-11-14 lookback_days=2 window=2026-11-12..2026-11-14 days=3
+2026-12-19 23:30:49,083 INFO w5 REQUEST source=weather city=nakhchivan start=2026-11-12 end=2026-11-14 attempt=1 status=200 ms=307
+2026-12-19 23:30:49,175 INFO w5 REQUEST source=air city=nakhchivan start=2026-11-12 end=2026-11-14 attempt=1 status=200 ms=85
+2026-12-19 23:30:49,182 INFO w5 EXTRACT_DONE city=nakhchivan start=2026-11-12 end=2026-11-14 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:30:49,183 INFO w5 PLAN city=lankaran watermark=2026-11-13 until=2026-11-14 lookback_days=2 window=2026-11-12..2026-11-14 days=3
+2026-12-19 23:30:49,569 INFO w5 REQUEST source=weather city=lankaran start=2026-11-12 end=2026-11-14 attempt=1 status=200 ms=384
+2026-12-19 23:30:49,981 INFO w5 REQUEST source=air city=lankaran start=2026-11-12 end=2026-11-14 attempt=1 status=200 ms=408
+2026-12-19 23:30:49,988 INFO w5 EXTRACT_DONE city=lankaran start=2026-11-12 end=2026-11-14 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:30:57,736 INFO w5 DQ run_id=2026-11-14__20261219T193057 city=mingachevir check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:57,737 INFO w5 DQ run_id=2026-11-14__20261219T193057 city=mingachevir check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:57,737 INFO w5 DQ run_id=2026-11-14__20261219T193057 city=mingachevir check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:57,737 INFO w5 DQ run_id=2026-11-14__20261219T193057 city=mingachevir check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:57,737 INFO w5 DQ run_id=2026-11-14__20261219T193057 city=mingachevir check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:57,737 INFO w5 DQ run_id=2026-11-14__20261219T193057 city=mingachevir check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:57,738 INFO w5 DQ run_id=2026-11-14__20261219T193057 city=mingachevir check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:57,818 INFO w5 VALIDATE_DONE city=mingachevir window=2026-11-12..2026-11-14 clean_rows=72 quarantined_rows=0
+2026-12-19 23:30:57,832 INFO w5 DQ run_id=2026-11-14__20261219T193057 city=nakhchivan check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:57,832 INFO w5 DQ run_id=2026-11-14__20261219T193057 city=nakhchivan check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:57,832 INFO w5 DQ run_id=2026-11-14__20261219T193057 city=nakhchivan check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:57,832 INFO w5 DQ run_id=2026-11-14__20261219T193057 city=nakhchivan check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:57,833 INFO w5 DQ run_id=2026-11-14__20261219T193057 city=nakhchivan check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:57,833 INFO w5 DQ run_id=2026-11-14__20261219T193057 city=nakhchivan check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:57,833 INFO w5 DQ run_id=2026-11-14__20261219T193057 city=nakhchivan check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:57,836 INFO w5 VALIDATE_DONE city=nakhchivan window=2026-11-12..2026-11-14 clean_rows=72 quarantined_rows=0
+2026-12-19 23:30:57,848 INFO w5 DQ run_id=2026-11-14__20261219T193057 city=lankaran check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:57,848 INFO w5 DQ run_id=2026-11-14__20261219T193057 city=lankaran check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:57,848 INFO w5 DQ run_id=2026-11-14__20261219T193057 city=lankaran check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:57,848 INFO w5 DQ run_id=2026-11-14__20261219T193057 city=lankaran check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:57,849 INFO w5 DQ run_id=2026-11-14__20261219T193057 city=lankaran check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:57,849 INFO w5 DQ run_id=2026-11-14__20261219T193057 city=lankaran check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:57,849 INFO w5 DQ run_id=2026-11-14__20261219T193057 city=lankaran check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:30:57,852 INFO w5 VALIDATE_DONE city=lankaran window=2026-11-12..2026-11-14 clean_rows=72 quarantined_rows=0
+2026-12-19 23:31:05,370 INFO w5 TRANSFORM_DONE city=mingachevir window=2026-11-12..2026-11-14 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:31:05,377 INFO w5 TRANSFORM_DONE city=nakhchivan window=2026-11-12..2026-11-14 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:31:05,383 INFO w5 TRANSFORM_DONE city=lankaran window=2026-11-12..2026-11-14 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:31:12,915 INFO w5 LOAD_CITY city=mingachevir silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-14
+2026-12-19 23:31:12,916 INFO w5 LOAD_CITY city=nakhchivan silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-14
+2026-12-19 23:31:12,917 INFO w5 LOAD_CITY city=lankaran silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-14
+2026-12-19 23:31:12,917 INFO w5 LOAD_DONE until=2026-11-14 silver_count 936->1008 gold_count 39->42 quarantine_count 0->0
+2026-12-19 23:31:29,893 INFO w5 RUN_START student=M2026201208 seed=2026201208 cities=mingachevir,nakhchivan,lankaran until=2026-11-14 lookback_days=2 max_retries=5 timeout_s=20
+2026-12-19 23:31:29,907 INFO w5 PLAN city=mingachevir watermark=2026-11-14 until=2026-11-14 lookback_days=2 window=2026-11-13..2026-11-14 days=2
+2026-12-19 23:31:30,232 INFO w5 REQUEST source=weather city=mingachevir start=2026-11-13 end=2026-11-14 attempt=1 status=200 ms=325
+2026-12-19 23:31:30,575 INFO w5 REQUEST source=air city=mingachevir start=2026-11-13 end=2026-11-14 attempt=1 status=200 ms=335
+2026-12-19 23:31:30,577 INFO w5 EXTRACT_DONE city=mingachevir start=2026-11-13 end=2026-11-14 days=2 weather_rows=48 air_rows=48
+2026-12-19 23:31:30,577 INFO w5 PLAN city=nakhchivan watermark=2026-11-14 until=2026-11-14 lookback_days=2 window=2026-11-13..2026-11-14 days=2
+2026-12-19 23:31:30,653 INFO w5 REQUEST source=weather city=nakhchivan start=2026-11-13 end=2026-11-14 attempt=1 status=200 ms=75
+2026-12-19 23:31:30,740 INFO w5 REQUEST source=air city=nakhchivan start=2026-11-13 end=2026-11-14 attempt=1 status=200 ms=85
+2026-12-19 23:31:30,744 INFO w5 EXTRACT_DONE city=nakhchivan start=2026-11-13 end=2026-11-14 days=2 weather_rows=48 air_rows=48
+2026-12-19 23:31:30,744 INFO w5 PLAN city=lankaran watermark=2026-11-14 until=2026-11-14 lookback_days=2 window=2026-11-13..2026-11-14 days=2
+2026-12-19 23:31:30,917 INFO w5 REQUEST source=weather city=lankaran start=2026-11-13 end=2026-11-14 attempt=1 status=200 ms=172
+2026-12-19 23:31:31,006 INFO w5 REQUEST source=air city=lankaran start=2026-11-13 end=2026-11-14 attempt=1 status=200 ms=84
+2026-12-19 23:31:31,007 INFO w5 EXTRACT_DONE city=lankaran start=2026-11-13 end=2026-11-14 days=2 weather_rows=48 air_rows=48
+2026-12-19 23:31:31,034 INFO w5 DQ run_id=2026-11-14__20261219T193131 city=mingachevir check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:31,034 INFO w5 DQ run_id=2026-11-14__20261219T193131 city=mingachevir check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:31,034 INFO w5 DQ run_id=2026-11-14__20261219T193131 city=mingachevir check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:31,034 INFO w5 DQ run_id=2026-11-14__20261219T193131 city=mingachevir check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:31,034 INFO w5 DQ run_id=2026-11-14__20261219T193131 city=mingachevir check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:31,034 INFO w5 DQ run_id=2026-11-14__20261219T193131 city=mingachevir check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:31,034 INFO w5 DQ run_id=2026-11-14__20261219T193131 city=mingachevir check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:31,075 INFO w5 VALIDATE_DONE city=mingachevir window=2026-11-13..2026-11-14 clean_rows=48 quarantined_rows=0
+2026-12-19 23:31:31,087 INFO w5 DQ run_id=2026-11-14__20261219T193131 city=nakhchivan check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:31,087 INFO w5 DQ run_id=2026-11-14__20261219T193131 city=nakhchivan check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:31,087 INFO w5 DQ run_id=2026-11-14__20261219T193131 city=nakhchivan check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:31,087 INFO w5 DQ run_id=2026-11-14__20261219T193131 city=nakhchivan check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:31,087 INFO w5 DQ run_id=2026-11-14__20261219T193131 city=nakhchivan check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:31,087 INFO w5 DQ run_id=2026-11-14__20261219T193131 city=nakhchivan check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:31,087 INFO w5 DQ run_id=2026-11-14__20261219T193131 city=nakhchivan check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:31,089 INFO w5 VALIDATE_DONE city=nakhchivan window=2026-11-13..2026-11-14 clean_rows=48 quarantined_rows=0
+2026-12-19 23:31:31,100 INFO w5 DQ run_id=2026-11-14__20261219T193131 city=lankaran check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:31,100 INFO w5 DQ run_id=2026-11-14__20261219T193131 city=lankaran check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:31,100 INFO w5 DQ run_id=2026-11-14__20261219T193131 city=lankaran check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:31,100 INFO w5 DQ run_id=2026-11-14__20261219T193131 city=lankaran check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:31,100 INFO w5 DQ run_id=2026-11-14__20261219T193131 city=lankaran check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:31,100 INFO w5 DQ run_id=2026-11-14__20261219T193131 city=lankaran check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:31,101 INFO w5 DQ run_id=2026-11-14__20261219T193131 city=lankaran check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:31,103 INFO w5 VALIDATE_DONE city=lankaran window=2026-11-13..2026-11-14 clean_rows=48 quarantined_rows=0
+2026-12-19 23:31:31,158 INFO w5 TRANSFORM_DONE city=mingachevir window=2026-11-13..2026-11-14 silver_rows=48 gold_rows=2 who_exceeded_days=0
+2026-12-19 23:31:31,162 INFO w5 TRANSFORM_DONE city=nakhchivan window=2026-11-13..2026-11-14 silver_rows=48 gold_rows=2 who_exceeded_days=0
+2026-12-19 23:31:31,166 INFO w5 TRANSFORM_DONE city=lankaran window=2026-11-13..2026-11-14 silver_rows=48 gold_rows=2 who_exceeded_days=0
+2026-12-19 23:31:31,199 INFO w5 LOAD_CITY city=mingachevir silver_rows=48 gold_rows=2 quarantine_rows=0 watermark=2026-11-14
+2026-12-19 23:31:31,199 INFO w5 LOAD_CITY city=nakhchivan silver_rows=48 gold_rows=2 quarantine_rows=0 watermark=2026-11-14
+2026-12-19 23:31:31,199 INFO w5 LOAD_CITY city=lankaran silver_rows=48 gold_rows=2 quarantine_rows=0 watermark=2026-11-14
+2026-12-19 23:31:31,200 INFO w5 LOAD_DONE until=2026-11-14 silver_count 1008->1008 gold_count 42->42 quarantine_count 0->0
+2026-12-19 23:31:31,200 INFO w5 RUN_END until=2026-11-14 counts={'silver_hourly': 1008, 'gold_city_daily': 42, 'quarantine': 0}
+2026-12-19 23:31:31,636 INFO w5 RUN_START student=M2026201208 seed=2026201208 cities=mingachevir,nakhchivan,lankaran until=2026-11-14 lookback_days=2 max_retries=5 timeout_s=20
+2026-12-19 23:31:31,650 INFO w5 PLAN city=mingachevir watermark=2026-11-14 until=2026-11-14 lookback_days=2 window=2026-11-13..2026-11-14 days=2
+2026-12-19 23:31:31,987 INFO w5 REQUEST source=weather city=mingachevir start=2026-11-13 end=2026-11-14 attempt=1 status=200 ms=336
+2026-12-19 23:31:32,334 INFO w5 REQUEST source=air city=mingachevir start=2026-11-13 end=2026-11-14 attempt=1 status=200 ms=343
+2026-12-19 23:31:32,335 INFO w5 EXTRACT_DONE city=mingachevir start=2026-11-13 end=2026-11-14 days=2 weather_rows=48 air_rows=48
+2026-12-19 23:31:32,335 INFO w5 PLAN city=nakhchivan watermark=2026-11-14 until=2026-11-14 lookback_days=2 window=2026-11-13..2026-11-14 days=2
+2026-12-19 23:31:32,419 INFO w5 REQUEST source=weather city=nakhchivan start=2026-11-13 end=2026-11-14 attempt=1 status=200 ms=83
+2026-12-19 23:31:32,507 INFO w5 REQUEST source=air city=nakhchivan start=2026-11-13 end=2026-11-14 attempt=1 status=200 ms=86
+2026-12-19 23:31:32,509 INFO w5 EXTRACT_DONE city=nakhchivan start=2026-11-13 end=2026-11-14 days=2 weather_rows=48 air_rows=48
+2026-12-19 23:31:32,509 INFO w5 PLAN city=lankaran watermark=2026-11-14 until=2026-11-14 lookback_days=2 window=2026-11-13..2026-11-14 days=2
+2026-12-19 23:31:32,695 INFO w5 REQUEST source=weather city=lankaran start=2026-11-13 end=2026-11-14 attempt=1 status=200 ms=186
+2026-12-19 23:31:32,791 INFO w5 REQUEST source=air city=lankaran start=2026-11-13 end=2026-11-14 attempt=1 status=200 ms=94
+2026-12-19 23:31:32,794 INFO w5 EXTRACT_DONE city=lankaran start=2026-11-13 end=2026-11-14 days=2 weather_rows=48 air_rows=48
+2026-12-19 23:31:32,825 INFO w5 DQ run_id=2026-11-14__20261219T193132 city=mingachevir check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:32,825 INFO w5 DQ run_id=2026-11-14__20261219T193132 city=mingachevir check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:32,825 INFO w5 DQ run_id=2026-11-14__20261219T193132 city=mingachevir check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:32,825 INFO w5 DQ run_id=2026-11-14__20261219T193132 city=mingachevir check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:32,825 INFO w5 DQ run_id=2026-11-14__20261219T193132 city=mingachevir check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:32,825 INFO w5 DQ run_id=2026-11-14__20261219T193132 city=mingachevir check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:32,825 INFO w5 DQ run_id=2026-11-14__20261219T193132 city=mingachevir check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:32,846 INFO w5 VALIDATE_DONE city=mingachevir window=2026-11-13..2026-11-14 clean_rows=48 quarantined_rows=0
+2026-12-19 23:31:32,859 INFO w5 DQ run_id=2026-11-14__20261219T193132 city=nakhchivan check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:32,859 INFO w5 DQ run_id=2026-11-14__20261219T193132 city=nakhchivan check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:32,859 INFO w5 DQ run_id=2026-11-14__20261219T193132 city=nakhchivan check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:32,859 INFO w5 DQ run_id=2026-11-14__20261219T193132 city=nakhchivan check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:32,859 INFO w5 DQ run_id=2026-11-14__20261219T193132 city=nakhchivan check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:32,859 INFO w5 DQ run_id=2026-11-14__20261219T193132 city=nakhchivan check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:32,859 INFO w5 DQ run_id=2026-11-14__20261219T193132 city=nakhchivan check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:32,861 INFO w5 VALIDATE_DONE city=nakhchivan window=2026-11-13..2026-11-14 clean_rows=48 quarantined_rows=0
+2026-12-19 23:31:32,874 INFO w5 DQ run_id=2026-11-14__20261219T193132 city=lankaran check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:32,874 INFO w5 DQ run_id=2026-11-14__20261219T193132 city=lankaran check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:32,874 INFO w5 DQ run_id=2026-11-14__20261219T193132 city=lankaran check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:32,874 INFO w5 DQ run_id=2026-11-14__20261219T193132 city=lankaran check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:32,874 INFO w5 DQ run_id=2026-11-14__20261219T193132 city=lankaran check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:32,874 INFO w5 DQ run_id=2026-11-14__20261219T193132 city=lankaran check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:32,874 INFO w5 DQ run_id=2026-11-14__20261219T193132 city=lankaran check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:32,876 INFO w5 VALIDATE_DONE city=lankaran window=2026-11-13..2026-11-14 clean_rows=48 quarantined_rows=0
+2026-12-19 23:31:32,901 INFO w5 TRANSFORM_DONE city=mingachevir window=2026-11-13..2026-11-14 silver_rows=48 gold_rows=2 who_exceeded_days=0
+2026-12-19 23:31:32,906 INFO w5 TRANSFORM_DONE city=nakhchivan window=2026-11-13..2026-11-14 silver_rows=48 gold_rows=2 who_exceeded_days=0
+2026-12-19 23:31:32,911 INFO w5 TRANSFORM_DONE city=lankaran window=2026-11-13..2026-11-14 silver_rows=48 gold_rows=2 who_exceeded_days=0
+2026-12-19 23:31:32,941 INFO w5 LOAD_CITY city=mingachevir silver_rows=48 gold_rows=2 quarantine_rows=0 watermark=2026-11-14
+2026-12-19 23:31:32,942 INFO w5 LOAD_CITY city=nakhchivan silver_rows=48 gold_rows=2 quarantine_rows=0 watermark=2026-11-14
+2026-12-19 23:31:32,942 INFO w5 LOAD_CITY city=lankaran silver_rows=48 gold_rows=2 quarantine_rows=0 watermark=2026-11-14
+2026-12-19 23:31:32,942 INFO w5 LOAD_DONE until=2026-11-14 silver_count 1008->1008 gold_count 42->42 quarantine_count 0->0
+2026-12-19 23:31:32,942 INFO w5 RUN_END until=2026-11-14 counts={'silver_hourly': 1008, 'gold_city_daily': 42, 'quarantine': 0}
+2026-12-19 23:31:33,370 INFO w5 RUN_START student=M2026201208 seed=2026201208 cities=mingachevir,nakhchivan,lankaran until=2026-11-15 lookback_days=2 max_retries=5 timeout_s=20
+2026-12-19 23:31:33,383 INFO w5 PLAN city=mingachevir watermark=2026-11-14 until=2026-11-15 lookback_days=2 window=2026-11-13..2026-11-15 days=3
+2026-12-19 23:31:34,730 INFO w5 REQUEST source=weather city=mingachevir start=2026-11-13 end=2026-11-15 attempt=1 status=200 ms=1346
+2026-12-19 23:31:35,061 INFO w5 REQUEST source=air city=mingachevir start=2026-11-13 end=2026-11-15 attempt=1 status=200 ms=330
+2026-12-19 23:31:35,063 INFO w5 EXTRACT_DONE city=mingachevir start=2026-11-13 end=2026-11-15 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:31:35,063 INFO w5 PLAN city=nakhchivan watermark=2026-11-14 until=2026-11-15 lookback_days=2 window=2026-11-13..2026-11-15 days=3
+2026-12-19 23:31:35,146 INFO w5 REQUEST source=weather city=nakhchivan start=2026-11-13 end=2026-11-15 attempt=1 status=200 ms=82
+2026-12-19 23:31:35,238 INFO w5 REQUEST source=air city=nakhchivan start=2026-11-13 end=2026-11-15 attempt=1 status=200 ms=89
+2026-12-19 23:31:35,243 INFO w5 EXTRACT_DONE city=nakhchivan start=2026-11-13 end=2026-11-15 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:31:35,244 INFO w5 PLAN city=lankaran watermark=2026-11-14 until=2026-11-15 lookback_days=2 window=2026-11-13..2026-11-15 days=3
+2026-12-19 23:31:35,442 INFO w5 REQUEST source=weather city=lankaran start=2026-11-13 end=2026-11-15 attempt=1 status=200 ms=198
+2026-12-19 23:31:35,524 INFO w5 REQUEST source=air city=lankaran start=2026-11-13 end=2026-11-15 attempt=1 status=200 ms=80
+2026-12-19 23:31:35,527 INFO w5 EXTRACT_DONE city=lankaran start=2026-11-13 end=2026-11-15 days=3 weather_rows=72 air_rows=72
+2026-12-19 23:31:35,549 INFO w5 DQ run_id=2026-11-15__20261219T193135 city=mingachevir check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:35,549 INFO w5 DQ run_id=2026-11-15__20261219T193135 city=mingachevir check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:35,549 INFO w5 DQ run_id=2026-11-15__20261219T193135 city=mingachevir check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:35,549 INFO w5 DQ run_id=2026-11-15__20261219T193135 city=mingachevir check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:35,549 INFO w5 DQ run_id=2026-11-15__20261219T193135 city=mingachevir check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:35,549 INFO w5 DQ run_id=2026-11-15__20261219T193135 city=mingachevir check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:35,549 INFO w5 DQ run_id=2026-11-15__20261219T193135 city=mingachevir check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:35,570 INFO w5 VALIDATE_DONE city=mingachevir window=2026-11-13..2026-11-15 clean_rows=72 quarantined_rows=0
+2026-12-19 23:31:35,584 INFO w5 DQ run_id=2026-11-15__20261219T193135 city=nakhchivan check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:35,584 INFO w5 DQ run_id=2026-11-15__20261219T193135 city=nakhchivan check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:35,584 INFO w5 DQ run_id=2026-11-15__20261219T193135 city=nakhchivan check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:35,584 INFO w5 DQ run_id=2026-11-15__20261219T193135 city=nakhchivan check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:35,584 INFO w5 DQ run_id=2026-11-15__20261219T193135 city=nakhchivan check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:35,584 INFO w5 DQ run_id=2026-11-15__20261219T193135 city=nakhchivan check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:35,584 INFO w5 DQ run_id=2026-11-15__20261219T193135 city=nakhchivan check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:35,587 INFO w5 VALIDATE_DONE city=nakhchivan window=2026-11-13..2026-11-15 clean_rows=72 quarantined_rows=0
+2026-12-19 23:31:35,601 INFO w5 DQ run_id=2026-11-15__20261219T193135 city=lankaran check=schema severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:35,601 INFO w5 DQ run_id=2026-11-15__20261219T193135 city=lankaran check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:35,601 INFO w5 DQ run_id=2026-11-15__20261219T193135 city=lankaran check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:35,601 INFO w5 DQ run_id=2026-11-15__20261219T193135 city=lankaran check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:35,601 INFO w5 DQ run_id=2026-11-15__20261219T193135 city=lankaran check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:35,601 INFO w5 DQ run_id=2026-11-15__20261219T193135 city=lankaran check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:35,601 INFO w5 DQ run_id=2026-11-15__20261219T193135 city=lankaran check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+2026-12-19 23:31:35,603 INFO w5 VALIDATE_DONE city=lankaran window=2026-11-13..2026-11-15 clean_rows=72 quarantined_rows=0
+2026-12-19 23:31:35,629 INFO w5 TRANSFORM_DONE city=mingachevir window=2026-11-13..2026-11-15 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:31:35,634 INFO w5 TRANSFORM_DONE city=nakhchivan window=2026-11-13..2026-11-15 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:31:35,639 INFO w5 TRANSFORM_DONE city=lankaran window=2026-11-13..2026-11-15 silver_rows=72 gold_rows=3 who_exceeded_days=0
+2026-12-19 23:31:35,671 INFO w5 LOAD_CITY city=mingachevir silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-15
+2026-12-19 23:31:35,671 INFO w5 LOAD_CITY city=nakhchivan silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-15
+2026-12-19 23:31:35,671 INFO w5 LOAD_CITY city=lankaran silver_rows=72 gold_rows=3 quarantine_rows=0 watermark=2026-11-15
+2026-12-19 23:31:35,671 INFO w5 LOAD_DONE until=2026-11-15 silver_count 1008->1080 gold_count 42->45 quarantine_count 0->0
+2026-12-19 23:31:35,671 INFO w5 RUN_END until=2026-11-15 counts={'silver_hourly': 1080, 'gold_city_daily': 45, 'quarantine': 0}

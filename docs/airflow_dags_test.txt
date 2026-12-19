@@ -1,0 +1,89 @@
+/Users/nihad/Downloads/de-w5-M2026201208/.venv/lib/python3.12/site-packages/airflow/cli/commands/dag_command.py:48 UserWarning: Could not import graphviz. Rendering graph to the graphical format will not be possible.
+[2026-12-19T23:23:24.823+0400] {dagbag.py:588} INFO - Filling up the DagBag from /Users/nihad/Downloads/de-w5-M2026201208/dags
+[2026-12-19T23:23:24.854+0400] {dag.py:4435} INFO - dagrun id: week5_M2026201208
+[2026-12-19T23:23:24.862+0400] {dag.py:4451} INFO - created dagrun <DagRun week5_M2026201208 @ 2026-11-03 00:00:00+00:00: manual__2026-11-03T00:00:00+00:00, state:running, queued_at: None. externally triggered: False>
+[2026-12-19T23:23:24.868+0400] {dag.py:4396} INFO - [DAG TEST] starting task_id=extract map_index=-1
+[2026-12-19T23:23:24.868+0400] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: week5_M2026201208.extract manual__2026-11-03T00:00:00+00:00 [scheduled]>
+[2026-12-19 23:23:29,901] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='M2026201208' AIRFLOW_CTX_DAG_ID='week5_M2026201208' AIRFLOW_CTX_TASK_ID='extract' AIRFLOW_CTX_EXECUTION_DATE='2026-11-03T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-11-03T00:00:00+00:00'
+[2026-12-19T23:23:29.901+0400] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='M2026201208' AIRFLOW_CTX_DAG_ID='week5_M2026201208' AIRFLOW_CTX_TASK_ID='extract' AIRFLOW_CTX_EXECUTION_DATE='2026-11-03T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-11-03T00:00:00+00:00'
+[2026-12-19T23:23:29.905+0400] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-19T23:23:30.012+0400] {extract.py:113} INFO - PLAN city=mingachevir watermark=2026-11-03 until=2026-11-03 lookback_days=2 window=2026-11-02..2026-11-03 days=2
+[2026-12-19T23:23:30.364+0400] {http_client.py:55} INFO - REQUEST source=weather city=mingachevir start=2026-11-02 end=2026-11-03 attempt=1 status=200 ms=351
+[2026-12-19T23:23:30.706+0400] {http_client.py:55} INFO - REQUEST source=air city=mingachevir start=2026-11-02 end=2026-11-03 attempt=1 status=200 ms=337
+[2026-12-19T23:23:30.711+0400] {extract.py:119} INFO - EXTRACT_DONE city=mingachevir start=2026-11-02 end=2026-11-03 days=2 weather_rows=48 air_rows=48
+[2026-12-19T23:23:30.711+0400] {extract.py:113} INFO - PLAN city=nakhchivan watermark=2026-11-03 until=2026-11-03 lookback_days=2 window=2026-11-02..2026-11-03 days=2
+[2026-12-19T23:23:31.009+0400] {http_client.py:55} INFO - REQUEST source=weather city=nakhchivan start=2026-11-02 end=2026-11-03 attempt=1 status=200 ms=297
+[2026-12-19T23:23:31.094+0400] {http_client.py:55} INFO - REQUEST source=air city=nakhchivan start=2026-11-02 end=2026-11-03 attempt=1 status=200 ms=82
+[2026-12-19T23:23:31.098+0400] {extract.py:119} INFO - EXTRACT_DONE city=nakhchivan start=2026-11-02 end=2026-11-03 days=2 weather_rows=48 air_rows=48
+[2026-12-19T23:23:31.098+0400] {extract.py:113} INFO - PLAN city=lankaran watermark=2026-11-03 until=2026-11-03 lookback_days=2 window=2026-11-02..2026-11-03 days=2
+[2026-12-19T23:23:31.293+0400] {http_client.py:55} INFO - REQUEST source=weather city=lankaran start=2026-11-02 end=2026-11-03 attempt=1 status=200 ms=194
+[2026-12-19T23:23:31.379+0400] {http_client.py:55} INFO - REQUEST source=air city=lankaran start=2026-11-02 end=2026-11-03 attempt=1 status=200 ms=81
+[2026-12-19T23:23:31.383+0400] {extract.py:119} INFO - EXTRACT_DONE city=lankaran start=2026-11-02 end=2026-11-03 days=2 weather_rows=48 air_rows=48
+[2026-12-19 23:23:31,385] {python.py:240} INFO - Done. Returned value was: {'until': '2026-11-03', 'windows': {'mingachevir': {'start': '2026-11-02', 'end': '2026-11-03'}, 'nakhchivan': {'start': '2026-11-02', 'end': '2026-11-03'}, 'lankaran': {'start': '2026-11-02', 'end': '2026-11-03'}}}
+[2026-12-19T23:23:31.385+0400] {python.py:240} INFO - Done. Returned value was: {'until': '2026-11-03', 'windows': {'mingachevir': {'start': '2026-11-02', 'end': '2026-11-03'}, 'nakhchivan': {'start': '2026-11-02', 'end': '2026-11-03'}, 'lankaran': {'start': '2026-11-02', 'end': '2026-11-03'}}}
+[2026-12-19T23:23:31.404+0400] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-19T23:23:31.405+0400] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=week5_M2026201208, task_id=extract, run_id=manual__2026-11-03T00:00:00+00:00, execution_date=20261103T000000, start_date=, end_date=20261219T192331
+[2026-12-19T23:23:31.411+0400] {dag.py:4410} INFO - [DAG TEST] end task task_id=extract map_index=-1
+[2026-12-19T23:23:31.419+0400] {dag.py:4396} INFO - [DAG TEST] starting task_id=validate map_index=-1
+[2026-12-19T23:23:31.419+0400] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: week5_M2026201208.validate manual__2026-11-03T00:00:00+00:00 [scheduled]>
+[2026-12-19 23:23:31,428] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='M2026201208' AIRFLOW_CTX_DAG_ID='week5_M2026201208' AIRFLOW_CTX_TASK_ID='validate' AIRFLOW_CTX_EXECUTION_DATE='2026-11-03T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-11-03T00:00:00+00:00'
+[2026-12-19T23:23:31.428+0400] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='M2026201208' AIRFLOW_CTX_DAG_ID='week5_M2026201208' AIRFLOW_CTX_TASK_ID='validate' AIRFLOW_CTX_EXECUTION_DATE='2026-11-03T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-11-03T00:00:00+00:00'
+[2026-12-19T23:23:31.428+0400] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-19T23:23:31.914+0400] {quality.py:159} INFO - DQ run_id=2026-11-03__20261219T192331 city=mingachevir check=schema severity=critical status=PASS failed_rows=0 detail=-
+[2026-12-19T23:23:31.914+0400] {quality.py:159} INFO - DQ run_id=2026-11-03__20261219T192331 city=mingachevir check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+[2026-12-19T23:23:31.915+0400] {quality.py:159} INFO - DQ run_id=2026-11-03__20261219T192331 city=mingachevir check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+[2026-12-19T23:23:31.915+0400] {quality.py:159} INFO - DQ run_id=2026-11-03__20261219T192331 city=mingachevir check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+[2026-12-19T23:23:31.915+0400] {quality.py:159} INFO - DQ run_id=2026-11-03__20261219T192331 city=mingachevir check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+[2026-12-19T23:23:31.915+0400] {quality.py:159} INFO - DQ run_id=2026-11-03__20261219T192331 city=mingachevir check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+[2026-12-19T23:23:31.915+0400] {quality.py:159} INFO - DQ run_id=2026-11-03__20261219T192331 city=mingachevir check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+[2026-12-19T23:23:31.959+0400] {quality.py:169} INFO - VALIDATE_DONE city=mingachevir window=2026-11-02..2026-11-03 clean_rows=48 quarantined_rows=0
+[2026-12-19T23:23:31.970+0400] {quality.py:159} INFO - DQ run_id=2026-11-03__20261219T192331 city=nakhchivan check=schema severity=critical status=PASS failed_rows=0 detail=-
+[2026-12-19T23:23:31.970+0400] {quality.py:159} INFO - DQ run_id=2026-11-03__20261219T192331 city=nakhchivan check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+[2026-12-19T23:23:31.970+0400] {quality.py:159} INFO - DQ run_id=2026-11-03__20261219T192331 city=nakhchivan check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+[2026-12-19T23:23:31.970+0400] {quality.py:159} INFO - DQ run_id=2026-11-03__20261219T192331 city=nakhchivan check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+[2026-12-19T23:23:31.970+0400] {quality.py:159} INFO - DQ run_id=2026-11-03__20261219T192331 city=nakhchivan check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+[2026-12-19T23:23:31.970+0400] {quality.py:159} INFO - DQ run_id=2026-11-03__20261219T192331 city=nakhchivan check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+[2026-12-19T23:23:31.970+0400] {quality.py:159} INFO - DQ run_id=2026-11-03__20261219T192331 city=nakhchivan check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+[2026-12-19T23:23:31.972+0400] {quality.py:169} INFO - VALIDATE_DONE city=nakhchivan window=2026-11-02..2026-11-03 clean_rows=48 quarantined_rows=0
+[2026-12-19T23:23:31.983+0400] {quality.py:159} INFO - DQ run_id=2026-11-03__20261219T192331 city=lankaran check=schema severity=critical status=PASS failed_rows=0 detail=-
+[2026-12-19T23:23:31.983+0400] {quality.py:159} INFO - DQ run_id=2026-11-03__20261219T192331 city=lankaran check=keys_not_null severity=critical status=PASS failed_rows=0 detail=-
+[2026-12-19T23:23:31.983+0400] {quality.py:159} INFO - DQ run_id=2026-11-03__20261219T192331 city=lankaran check=unique_city_ts severity=critical status=PASS failed_rows=0 detail=-
+[2026-12-19T23:23:31.983+0400] {quality.py:159} INFO - DQ run_id=2026-11-03__20261219T192331 city=lankaran check=completeness_24h severity=critical status=PASS failed_rows=0 detail=-
+[2026-12-19T23:23:31.983+0400] {quality.py:159} INFO - DQ run_id=2026-11-03__20261219T192331 city=lankaran check=measurement_not_null severity=warning status=PASS failed_rows=0 detail=-
+[2026-12-19T23:23:31.983+0400] {quality.py:159} INFO - DQ run_id=2026-11-03__20261219T192331 city=lankaran check=valid_range severity=warning status=PASS failed_rows=0 detail=-
+[2026-12-19T23:23:31.983+0400] {quality.py:159} INFO - DQ run_id=2026-11-03__20261219T192331 city=lankaran check=pm25_le_pm10 severity=warning status=PASS failed_rows=0 detail=-
+[2026-12-19T23:23:31.985+0400] {quality.py:169} INFO - VALIDATE_DONE city=lankaran window=2026-11-02..2026-11-03 clean_rows=48 quarantined_rows=0
+[2026-12-19 23:23:31,985] {python.py:240} INFO - Done. Returned value was: {'until': '2026-11-03', 'windows': {'mingachevir': {'start': '2026-11-02', 'end': '2026-11-03'}, 'nakhchivan': {'start': '2026-11-02', 'end': '2026-11-03'}, 'lankaran': {'start': '2026-11-02', 'end': '2026-11-03'}}, 'run_id': '2026-11-03__20261219T192331'}
+[2026-12-19T23:23:31.985+0400] {python.py:240} INFO - Done. Returned value was: {'until': '2026-11-03', 'windows': {'mingachevir': {'start': '2026-11-02', 'end': '2026-11-03'}, 'nakhchivan': {'start': '2026-11-02', 'end': '2026-11-03'}, 'lankaran': {'start': '2026-11-02', 'end': '2026-11-03'}}, 'run_id': '2026-11-03__20261219T192331'}
+[2026-12-19T23:23:31.988+0400] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-19T23:23:31.988+0400] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=week5_M2026201208, task_id=validate, run_id=manual__2026-11-03T00:00:00+00:00, execution_date=20261103T000000, start_date=, end_date=20261219T192331
+[2026-12-19T23:23:31.991+0400] {dag.py:4410} INFO - [DAG TEST] end task task_id=validate map_index=-1
+[2026-12-19T23:23:31.994+0400] {dag.py:4396} INFO - [DAG TEST] starting task_id=transform map_index=-1
+[2026-12-19T23:23:31.994+0400] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: week5_M2026201208.transform manual__2026-11-03T00:00:00+00:00 [scheduled]>
+[2026-12-19 23:23:31,999] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='M2026201208' AIRFLOW_CTX_DAG_ID='week5_M2026201208' AIRFLOW_CTX_TASK_ID='transform' AIRFLOW_CTX_EXECUTION_DATE='2026-11-03T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-11-03T00:00:00+00:00'
+[2026-12-19T23:23:31.999+0400] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='M2026201208' AIRFLOW_CTX_DAG_ID='week5_M2026201208' AIRFLOW_CTX_TASK_ID='transform' AIRFLOW_CTX_EXECUTION_DATE='2026-11-03T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-11-03T00:00:00+00:00'
+[2026-12-19T23:23:31.999+0400] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-19T23:23:32.060+0400] {transform.py:60} INFO - TRANSFORM_DONE city=mingachevir window=2026-11-02..2026-11-03 silver_rows=48 gold_rows=2 who_exceeded_days=1
+[2026-12-19T23:23:32.065+0400] {transform.py:60} INFO - TRANSFORM_DONE city=nakhchivan window=2026-11-02..2026-11-03 silver_rows=48 gold_rows=2 who_exceeded_days=0
+[2026-12-19T23:23:32.070+0400] {transform.py:60} INFO - TRANSFORM_DONE city=lankaran window=2026-11-02..2026-11-03 silver_rows=48 gold_rows=2 who_exceeded_days=2
+[2026-12-19 23:23:32,070] {python.py:240} INFO - Done. Returned value was: {'until': '2026-11-03', 'windows': {'mingachevir': {'start': '2026-11-02', 'end': '2026-11-03'}, 'nakhchivan': {'start': '2026-11-02', 'end': '2026-11-03'}, 'lankaran': {'start': '2026-11-02', 'end': '2026-11-03'}}, 'run_id': '2026-11-03__20261219T192331'}
+[2026-12-19T23:23:32.070+0400] {python.py:240} INFO - Done. Returned value was: {'until': '2026-11-03', 'windows': {'mingachevir': {'start': '2026-11-02', 'end': '2026-11-03'}, 'nakhchivan': {'start': '2026-11-02', 'end': '2026-11-03'}, 'lankaran': {'start': '2026-11-02', 'end': '2026-11-03'}}, 'run_id': '2026-11-03__20261219T192331'}
+[2026-12-19T23:23:32.074+0400] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-19T23:23:32.074+0400] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=week5_M2026201208, task_id=transform, run_id=manual__2026-11-03T00:00:00+00:00, execution_date=20261103T000000, start_date=, end_date=20261219T192332
+[2026-12-19T23:23:32.076+0400] {dag.py:4410} INFO - [DAG TEST] end task task_id=transform map_index=-1
+[2026-12-19T23:23:32.079+0400] {dag.py:4396} INFO - [DAG TEST] starting task_id=load map_index=-1
+[2026-12-19T23:23:32.079+0400] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: week5_M2026201208.load manual__2026-11-03T00:00:00+00:00 [scheduled]>
+[2026-12-19 23:23:32,084] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='M2026201208' AIRFLOW_CTX_DAG_ID='week5_M2026201208' AIRFLOW_CTX_TASK_ID='load' AIRFLOW_CTX_EXECUTION_DATE='2026-11-03T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-11-03T00:00:00+00:00'
+[2026-12-19T23:23:32.084+0400] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='M2026201208' AIRFLOW_CTX_DAG_ID='week5_M2026201208' AIRFLOW_CTX_TASK_ID='load' AIRFLOW_CTX_EXECUTION_DATE='2026-11-03T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-11-03T00:00:00+00:00'
+[2026-12-19T23:23:32.084+0400] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-19T23:23:32.117+0400] {load.py:103} INFO - LOAD_CITY city=mingachevir silver_rows=48 gold_rows=2 quarantine_rows=0 watermark=2026-11-03
+[2026-12-19T23:23:32.117+0400] {load.py:103} INFO - LOAD_CITY city=nakhchivan silver_rows=48 gold_rows=2 quarantine_rows=0 watermark=2026-11-03
+[2026-12-19T23:23:32.117+0400] {load.py:103} INFO - LOAD_CITY city=lankaran silver_rows=48 gold_rows=2 quarantine_rows=0 watermark=2026-11-03
+[2026-12-19T23:23:32.117+0400] {load.py:107} INFO - LOAD_DONE until=2026-11-03 silver_count 216->216 gold_count 9->9 quarantine_count 0->0
+[2026-12-19 23:23:32,117] {python.py:240} INFO - Done. Returned value was: {'until': '2026-11-03', 'windows': {'mingachevir': {'start': '2026-11-02', 'end': '2026-11-03'}, 'nakhchivan': {'start': '2026-11-02', 'end': '2026-11-03'}, 'lankaran': {'start': '2026-11-02', 'end': '2026-11-03'}}, 'run_id': '2026-11-03__20261219T192331', 'counts': {'silver_hourly': 216, 'gold_city_daily': 9, 'quarantine': 0}}
+[2026-12-19T23:23:32.117+0400] {python.py:240} INFO - Done. Returned value was: {'until': '2026-11-03', 'windows': {'mingachevir': {'start': '2026-11-02', 'end': '2026-11-03'}, 'nakhchivan': {'start': '2026-11-02', 'end': '2026-11-03'}, 'lankaran': {'start': '2026-11-02', 'end': '2026-11-03'}}, 'run_id': '2026-11-03__20261219T192331', 'counts': {'silver_hourly': 216, 'gold_city_daily': 9, 'quarantine': 0}}
+[2026-12-19T23:23:32.120+0400] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-19T23:23:32.121+0400] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=week5_M2026201208, task_id=load, run_id=manual__2026-11-03T00:00:00+00:00, execution_date=20261103T000000, start_date=, end_date=20261219T192332
+[2026-12-19T23:23:32.123+0400] {dag.py:4410} INFO - [DAG TEST] end task task_id=load map_index=-1
+[2026-12-19T23:23:32.124+0400] {dagrun.py:854} INFO - Marking run <DagRun week5_M2026201208 @ 2026-11-03 00:00:00+00:00: manual__2026-11-03T00:00:00+00:00, state:running, queued_at: None. externally triggered: False> successful
+[2026-12-19T23:23:32.124+0400] {dagrun.py:905} INFO - DagRun Finished: dag_id=week5_M2026201208, execution_date=2026-11-03 00:00:00+00:00, run_id=manual__2026-11-03T00:00:00+00:00, run_start_date=2026-11-03 00:00:00+00:00, run_end_date=2026-12-19 19:23:32.124431+00:00, run_duration=4044212.124431, state=success, external_trigger=False, run_type=manual, data_interval_start=2026-11-02 00:00:00+00:00, data_interval_end=2026-11-03 00:00:00+00:00, dag_hash=None
