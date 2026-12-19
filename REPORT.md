@@ -4,7 +4,7 @@
 **Data:** Open-Meteo Historical Weather + Air Quality (pulsuz, açarsız) · **Şəhərlər (ID ilə seçilib):** Mingəçevir, Naxçıvan, Lənkəran
 
 Tapşırığın mətni: [`TASK.md`](TASK.md). Bütün rəqəmlər [`logs/pipeline.log`](logs/pipeline.log)-dan və DuckDB-dən götürülüb.
-Onları yenidən hesablamaq üçün: `.venv/bin/python -m src.log_report` (çıxış: [`docs/log_report.txt`](docs/log_report.txt)).
+Onları yenidən hesablamaq üçün: `.venv/bin/python -m src.log_report` (çıxış: [`docs/log_report.txt`](docs/log_report.txt), [ekran](screenshots/03_log_report.png)).
 
 ## 1. Log statistikası
 
@@ -20,12 +20,12 @@ Log 17 pipeline run-ını əhatə edir: Airflow backfill (2026-11-01 … 11-14, 
 | DQ yoxlaması | 7 yoxlama × 3 şəhər × 17 run = **357 nəticə, hamısı PASS** |
 
 **Dürüst qeyd:** Open-Meteo-nun noyabr datası təmizdir, ona görə real run-larda heç bir yoxlama işə düşmədi.
-Hər yoxlamanın pis datanı həqiqətən tutduğunu süni data ilə 21 unit test sübut edir ([`docs/pytest.txt`](docs/pytest.txt)):
+Hər yoxlamanın pis datanı həqiqətən tutduğunu süni data ilə 21 unit test sübut edir ([`docs/pytest.txt`](docs/pytest.txt), [ekran](screenshots/02_pytest.png)):
 dublikat saat, itmiş saatlar, `NULL`, 75 °C, 130% rütubət, mənfi PM2.5, PM2.5 > PM10, bir sətirdə bir neçə problem.
 
 ## 2. İnkrementallıq sübutu
 
-Tam çıxış: [`docs/incremental_proof.txt`](docs/incremental_proof.txt) (`scripts/incremental_demo.sh 2026-11-14`).
+Tam çıxış: [`docs/incremental_proof.txt`](docs/incremental_proof.txt) (`scripts/incremental_demo.sh 2026-11-14`), ekran: [`screenshots/01_incremental_proof.png`](screenshots/01_incremental_proof.png).
 
 | Addım | Pəncərə (hər şəhər) | silver | gold | watermark |
 |---|---|---|---|---|
