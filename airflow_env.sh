@@ -1,0 +1,7 @@
+export PATH="$PWD/.venv/bin:$PATH"
+export AIRFLOW_HOME="$PWD/.airflow"
+export AIRFLOW__CORE__DAGS_FOLDER="$PWD/dags"
+export AIRFLOW__CORE__LOAD_EXAMPLES=False
+export AIRFLOW__WEBSERVER__EXPOSE_CONFIG=False
+export NO_PROXY='*'
+export OBJC_DISABLE_INITIALIZE_FORK_SAFETY=YES
