@@ -6,9 +6,10 @@ from pathlib import Path
 
 import requests
 
-from src.config import BRONZE_DIR, CITIES, SOURCES, TIMEZONE, City, HttpConfig
+from src.config import BRONZE_DIR, CITIES, INITIAL_START, LOOKBACK_DAYS, SOURCES, TIMEZONE, City, HttpConfig
 from src.http_client import get_json
 from src.log_setup import get_logger
+from src.warehouse import read_watermarks
 
 log = get_logger()
 
@@ -27,6 +28,19 @@ class Window:
     @classmethod
     def from_dict(cls, raw: dict) -> "Window":
         return cls(date.fromisoformat(raw["start"]), date.fromisoformat(raw["end"]))
+
+
+def plan_window(
+    watermark: date | None,
+    until: date,
+    lookback_days: int = LOOKBACK_DAYS,
+    initial_start: date = INITIAL_START,
+) -> Window:
+    if until < initial_start:
+        raise ValueError(f"until={until} is before initial start {initial_start}")
+    latest_allowed_start = until - timedelta(days=lookback_days - 1)
+    start = initial_start if watermark is None else watermark - timedelta(days=lookback_days - 1)
+    return Window(max(initial_start, min(start, latest_allowed_start)), until)
 
 
 def bronze_path(source: str, city_slug: str, day: date) -> Path:
@@ -88,15 +102,22 @@ def extract_city(session: requests.Session, city: City, window: Window, cfg: Htt
     return rows
 
 
-def extract_window(window: Window, cfg: HttpConfig | None = None) -> dict:
+def extract_incremental(until: date, cfg: HttpConfig | None = None, lookback_days: int = LOOKBACK_DAYS) -> dict:
     cfg = cfg or HttpConfig()
+    watermarks = read_watermarks()
     windows = {}
     with requests.Session() as session:
         for city in CITIES:
+            watermark = watermarks.get(city.slug)
+            window = plan_window(watermark, until, lookback_days)
+            log.info(
+                "PLAN city=%s watermark=%s until=%s lookback_days=%d window=%s..%s days=%d",
+                city.slug, watermark, until, lookback_days, window.start, window.end, len(window.days()),
+            )
             rows = extract_city(session, city, window, cfg)
             windows[city.slug] = window.to_dict()
             log.info(
                 "EXTRACT_DONE city=%s start=%s end=%s days=%d weather_rows=%d air_rows=%d",
                 city.slug, window.start, window.end, len(window.days()), rows["weather"], rows["air"],
             )
-    return {"windows": windows}
+    return {"until": until.isoformat(), "windows": windows}
